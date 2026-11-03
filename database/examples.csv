@@ -138,6 +138,7 @@ Random,,"When she drinks a lot of water, she doesn’t eat a lot.","bass teshrab
 Random,,"No, stop, enough.","la, khalas, bass.",
 Random,,He has only one dog.,3endoo kalb waa7ed bass.,
 Random,,They are small but we are tall.,henne 2Saar bass ne7na Twaal.,
+Random,magic,magical power,2uuweh se7riiyeh,
 Professions,,she works as schoolteacher,bteshteghel m3allmit madraseh.,
 Professions,,my father is an employee at a company,bayy ye mwazzafe shsherkeh,
 Professions,,my sister works in a hospital,ekthei bteshteghel bi meshtashfa,
@@ -195,6 +196,7 @@ Times,week,in 1 week,ba3ed jem3eh / ba3ed usbu3,
 Times,time,she is on time,betkuun 3ala l-wa2et,
 Times,spring,spring fruits,fweikeh r-rabii3iiyeh,
 Times,fall,autumn clothes,tyeib l-khariifiiyeh,
+Times,season (fall…),It’s winter.,be faSle sh-shetaa,
 Food,,I want one kilo of apples,baddei kilo teffei7,
 Food,,I want 3 apples,baddei tleit teffei7eit,
 Food,,slice of bread,uT3et khebezz,
@@ -250,6 +252,10 @@ Verbs,to look at,What did you (pl) look at?,3ala shuu tfarrajtoo?,present perfec
 Verbs,to wash,I did the laundry.,ghassalet l-ghasiil,present perfect
 Verbs,should,I should have (+ verb),kein leizem (+ verb),present perfect
 Verbs,to need,I needed / I was in need of,kein leizemnei / kenet be 7aajeh la,present perfect
+Verbs,to hide (yourself),You’re hiding behind your finger (fooling yourself).,btetkhabbei waraa uSba3ek,present continuous
+Verbs,to brush,I brush my teeth and my hair.,bfarshei sneinei wu sha3rei,present continuous
+Verbs,to let / to allow / to keep,it makes me …,betkhalliinei,present continuous
+Verbs,to shake / to move,I’m shaking.,3am hezz,present continuous
 Daily,last / end,the last cookies,eikher cookies,
 Daily,importance,the important,le mhemm,
 Daily,importance,most important,ahamm,
@@ -260,5 +266,6 @@ Daily,another,other things,gheir eshyaa,
 Daily,another,something else,shii teinei,
 Daily,second,second thing,shii teinei,
 Daily,second,second things,eshyaa teinyeh,
+Daily,alone,She said to herself.,2aalet la7alaa,
 People,people,in the world there are a lot of people,be l-3aalam fii ktiir 3aalam,
 People,world,in the world there are a lot of people,be l-3aalam fii ktiir 3aalam,

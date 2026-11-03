@@ -1649,6 +1649,7 @@ to wear,present continuous,nehna,mnelbus
 to wear,present continuous,entoo,btelebsoo
 to wear,present continuous,henne,byelebsoo
 to wear,present perfect,infinitive,lebes
+to wear,present perfect,anaa,lbeset
 to practice,present continuous,anaa,betmarran
 to practice,present continuous,enta,btetmarran
 to practice,present continuous,ente,btetmarranei
@@ -1740,6 +1741,9 @@ to wake up,present perfect,hiiye,fei2et
 to wake up,present perfect,nehna,fe2naa
 to wake up,present perfect,entoo,fe2too
 to wake up,present perfect,henne,fei2oo
+to wake up,active participle,"male, singular",feiye2
+to wake up,active participle,"female, singular",feiy2ah
+to wake up,active participle,plural,feiy2iin
 to choose,present continuous,anaa,bekhtaar
 to choose,present continuous,enta,btekhtaar
 to choose,present continuous,ente,btekhtaarei
@@ -2099,6 +2103,9 @@ to like / to fall in love,present perfect,hiiye,7abbet
 to like / to fall in love,present perfect,nehna,7abbnaa
 to like / to fall in love,present perfect,entoo,7abbaytoo
 to like / to fall in love,present perfect,henne,7abboo
+to like / to fall in love,active participle,"male, singular",7aabeb
+to like / to fall in love,active participle,"female, singular",7aabbeh
+to like / to fall in love,active participle,plural,7aabbiin
 to wash the dishes,present continuous,anaa,bejlei
 to wash the dishes,present continuous,enta,btejlei
 to wash the dishes,present continuous,ente,btejlei
@@ -2242,6 +2249,7 @@ to sweep,present perfect,infinitive,kannas
 to carry (7emel),present continuous,anaa,be7mul
 to carry (7emel),present perfect,infinitive,7emel
 to laugh,present continuous,nehna,mnuD7ak
+to laugh,present perfect,infinitive,Du7ek
 good night,addressee,enta,tusba7 3ala kheir
 good night,addressee,ente,tusba7ei 3ala kheir
 good night,addressee,entoo,tusba7oo 3ala kheir
@@ -2693,3 +2701,66 @@ to benefit,present perfect,hiiye,stafeidet
 to benefit,present perfect,nehna,stafadnaa
 to benefit,present perfect,entoo,stafadtoo
 to benefit,present perfect,henne,stafeidoo
+alone,person,anaa,lawa7dei / la7aalei
+alone,person,huuwe,lawa7doo / la7aloo
+alone,person,hiiye,la7alaa
+alone,person,henne,la7aalon
+to smell,present perfect,infinitive,shamm
+to smell,present continuous,anaa,bshemm
+to manage,present perfect,infinitive,dabbar
+to manage,present continuous,anaa,bdabber
+to hug,present perfect,infinitive,Damm
+to hug,present continuous,anaa,bDomm
+to turn on,present perfect,infinitive,dawwar
+to turn on,present continuous,anaa,bdawwer
+calm,gender & number,"male, singular",reiye2
+calm,gender & number,"female, singular",reiy2ah
+calm,gender & number,plural,reiy2iin
+to send,present continuous,anaa,beb3at
+to send,present continuous,enta,bteb3at
+to send,present continuous,ente,bteb3atei
+to send,present continuous,huuwe,byeb3at
+to send,present continuous,hiiye,bteb3at
+to send,present continuous,nehna,mneb3at
+to send,present continuous,entoo,bteb3atoo
+to send,present continuous,henne,byeb3atoo
+to send,present perfect,infinitive,ba3at
+to hide (something),present perfect,infinitive,khabba
+to hide (yourself),present perfect,infinitive,tkhabba
+to hide (yourself),present continuous,ente,btetkhabbei
+to fly,present perfect,infinitive,Taar
+to fly,present perfect,hiiye,Taaret
+to fly,present continuous,anaa,bTiir
+to let / to allow / to keep,present perfect,infinitive,khalla
+to let / to allow / to keep,present continuous,anaa,bkhallei
+to let / to allow / to keep,present continuous,enta,betkhallei
+to let / to allow / to keep,present continuous,ente,betkhallei
+to let / to allow / to keep,present continuous,huuwe,bekhallei
+to let / to allow / to keep,present continuous,hiiye,betkhallei
+to let / to allow / to keep,present continuous,nehna,menkhallei
+to let / to allow / to keep,present continuous,entoo,betkhalloo
+to let / to allow / to keep,present continuous,henne,bekhalloo
+magic,adjective,"male, singular",se7rei
+magic,adjective,"female, singular",se7riiyeh
+magic,adjective,plural,se7riiyiin
+to live (to be alive),present perfect,infinitive,3aash
+to live (to be alive),active participle,"male, singular",3aayesh
+to live (to be alive),active participle,"female, singular",3aaysheh
+to live (to be alive),active participle,plural,3aayshiin
+to let in,present perfect,infinitive,fawwat
+to let in,present continuous,anaa,bfawwet
+to shake / to move,present perfect,infinitive,hazz
+to shake / to move,present continuous,anaa,bhezz
+to be quiet / to stop talking,present perfect,infinitive,sakat
+to be quiet / to stop talking,present perfect,anaa,sakatet
+horse,number,singular,7Saan
+horse,number,plural,u7osneh
+idea,number,singular,fekrah
+idea,number,plural,afkaar
+rose,number,singular,wardeh
+rose,number,plural,wared / wruud
+body,possessive,hiiye,jesmaa
+because of you,addressee,enta,besababak
+because of you,addressee,ente,besababek
+what about … / what do you think of …,addressee,enta,shuu ra2yak
+what about … / what do you think of …,addressee,ente,shuu ra2yek
