@@ -1036,8 +1036,14 @@ to open,present perfect,infinitive,fata7
 to fry,active participle,"male, singular",2alei
 to fry,present perfect,infinitive,2alla
 to fry,present continuous,anaa,b2allei
+to grill,present continuous,anaa,beshwei
 to grill,present continuous,enta,bteshwei
-to grill,present continuous,anaa,bshwei
+to grill,present continuous,ente,bteshwei
+to grill,present continuous,huuwe,byeshwei
+to grill,present continuous,hiiye,bteshwei
+to grill,present continuous,nehna,mneshwei
+to grill,present continuous,entoo,bteshwoo
+to grill,present continuous,henne,byeshwoo
 to grill,active participle,"male, singular",shawei
 to grill,present perfect,infinitive,shawa
 to speak / to talk,present continuous,anaa,be7kei
@@ -2180,9 +2186,9 @@ to touch (da2ar),present continuous,anaa,bed2ar
 to touch (da2ar),present perfect,infinitive,da2ar
 to touch (lamas),present continuous,anaa,belmus
 to touch (lamas),present perfect,infinitive,lamas
+to dream,present continuous,anaa,be7lam
 to dream,present perfect,anaa,7elmet
 to dream,present perfect,infinitive,7elem
-to dream,present continuous,anaa,ba7lam
 to burn,present continuous,anaa,be7ru2
 to burn,active participle,"male, singular",ma7ruu2
 to burn,active participle,"female, singular",ma7ruu2ah
@@ -2683,6 +2689,14 @@ to need,present perfect,hiiye,kein leizemaa
 to need,present perfect,nehna,kein leizemnaa
 to need,present perfect,entoo,kein leizemkon
 to need,present perfect,henne,kein leizemon
+to invite,present continuous,anaa,ba3zem
+to invite,present continuous,enta,bta3zem
+to invite,present continuous,ente,bta3zmei
+to invite,present continuous,huuwe,bya3zem
+to invite,present continuous,hiiye,bta3zem
+to invite,present continuous,nehna,mn3ezem
+to invite,present continuous,entoo,bta3zmoo
+to invite,present continuous,henne,bya3zmoo
 to invite,present perfect,infinitive,3azam
 to invite,present perfect,anaa,3azamet
 to invite,present perfect,enta,3azamet
@@ -2692,7 +2706,14 @@ to invite,present perfect,hiiye,3azamet
 to invite,present perfect,nehna,3azamnaa
 to invite,present perfect,entoo,3azamtoo
 to invite,present perfect,henne,3azamoo
-to invite,present continuous,anaa,b3azem
+to miss,present continuous,anaa,beshte2
+to miss,present continuous,enta,bteshte2
+to miss,present continuous,ente,bteshte2ei
+to miss,present continuous,huuwe,byeshte2
+to miss,present continuous,hiiye,bteshte2
+to miss,present continuous,nehna,mneshte2
+to miss,present continuous,entoo,bteshte2oo
+to miss,present continuous,henne,byeshte2oo
 to miss,present perfect,infinitive,shtei2
 to miss,present perfect,anaa,shta2et
 to miss,present perfect,enta,shta2et
@@ -2702,7 +2723,6 @@ to miss,present perfect,hiiye,shtei2et
 to miss,present perfect,nehna,shta2naa
 to miss,present perfect,entoo,shta2too
 to miss,present perfect,henne,shtei2oo
-to miss,present continuous,anaa,bshte2
 to benefit,present perfect,infinitive,stafeid
 to benefit,present perfect,anaa,stafadet
 to benefit,present perfect,enta,stafadet
