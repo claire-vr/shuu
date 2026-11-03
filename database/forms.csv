@@ -563,9 +563,9 @@ black,gender & number,plural,suud
 white,gender & number,"male, singular",abyaD
 white,gender & number,"female, singular",bayDaa
 white,gender & number,plural,biiD
-cold (emotionally) / slow,gender & number,"male, singular",beired
-cold (emotionally) / slow,gender & number,"female, singular",beirdeh
-cold (emotionally) / slow,gender & number,plural,beirdiin
+cold / slow (also emotionally),gender & number,"male, singular",beired
+cold / slow (also emotionally),gender & number,"female, singular",beirdeh
+cold / slow (also emotionally),gender & number,plural,beirdiin
 hot,gender & number,"male, singular",sukhen
 hot,gender & number,"female, singular",sukhneh
 hot,gender & number,plural,sukhniin
@@ -984,7 +984,7 @@ to wait,active participle,"male, singular",naaTer
 to wait,active participle,"female, singular",naaTrah
 to wait,active participle,plural,naaTriin
 to wait,present perfect,infinitive,naTar
-to wait,present continuous,anaa,bunTor
+to wait,present continuous,anaa,bunTur
 to hear / to listen,present continuous,anaa,besma3
 to hear / to listen,present continuous,enta,btesma3
 to hear / to listen,present continuous,ente,btesma3ei
@@ -1701,7 +1701,7 @@ to sit,active participle,"female, singular",2aa3deh
 to sit,active participle,plural,2aa3diin
 to sit,present perfect,infinitive,2a3ad
 to stand up,present continuous,anaa,buu2af
-to change,present continuous,ente,betshayyrei
+to change,present continuous,ente,betghayyrei
 to change,present perfect,infinitive,ghayyar
 to bring / to get,present continuous,anaa,bjiib
 to bring / to get,present continuous,enta,betjiib
@@ -2086,6 +2086,7 @@ to be afraid,present continuous,hiiye,betkhaaf
 to be afraid,present continuous,nehna,menkhaaf
 to be afraid,present continuous,entoo,betkhaafoo
 to be afraid,present continuous,henne,bekhaafoo
+to be afraid,active participle,"male, singular",khaayef
 to emigrate,present continuous,anaa,bheijer
 to emigrate,present continuous,enta,betheijer
 to emigrate,present continuous,ente,betheijrei
@@ -2891,3 +2892,20 @@ to calm down,present perfect,infinitive,raa2
 to calm down,active participle,"male, singular",reiye2
 to calm down,active participle,"female, singular",reiy2ah
 to calm down,active participle,plural,reiy2iin
+to worry,present continuous,anaa,be2la2
+to worry,present perfect,infinitive,2ele2
+to sweat,present continuous,anaa,be3ra2
+to sweat,present perfect,infinitive,3ere2
+to enter,present perfect,infinitive,feit
+to introduce (someone),present perfect,infinitive,3arraf 3ala
+don’t worry,addressee,enta,maa te2la2
+don’t worry,addressee,ente,maa te2la2ei
+don’t worry,addressee,entoo,maa te2la2oo
+cloud,number,singular,ghayem
+cloud,number,plural,ghaym / ghyuum
+souk,number,singular,suu2
+souk,number,plural,aswei2
+choice,number,singular,khayaar
+choice,number,plural,khayaarah
+right / true,gender & number,"male, singular",Sa7ii7
+right / true,gender & number,"female, singular",Sa7ii7ah

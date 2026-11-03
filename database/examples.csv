@@ -197,6 +197,7 @@ Times,time,she is on time,betkuun 3ala l-wa2et,
 Times,spring,spring fruits,fweikeh r-rabii3iiyeh,
 Times,fall,autumn clothes,tyeib l-khariifiiyeh,
 Times,season (fall…),It’s winter.,be faSle sh-shetaa,
+Times,earlier,earlier than usual,abkar men l-3aadeh,
 Food,,I want one kilo of apples,baddei kilo teffei7,
 Food,,I want 3 apples,baddei tleit teffei7eit,
 Food,,slice of bread,uT3et khebezz,
@@ -256,6 +257,10 @@ Verbs,to hide (yourself),You’re hiding behind your finger (fooling yourself).,
 Verbs,to brush,I brush my teeth and my hair.,bfarshei sneinei wu sha3rei,present continuous
 Verbs,to let / to allow / to keep,it makes me …,betkhalliinei,present continuous
 Verbs,to shake / to move,You’re shaking.,3am thezz,present continuous
+Verbs,to help,I will help you (f).,anaa ra7 sei3dek,future
+Verbs,to hear / to listen,They heard her.,sem3uuwaa,present perfect
+Verbs,to open,He opened the door.,fata7 l-beib,present perfect
+Verbs,to close,He closed the door.,sakkar l-beib,present perfect
 Daily,last / end,the last cookies,eikher cookies,
 Daily,importance,the important,le mhemm,
 Daily,importance,most important,ahamm,
@@ -267,5 +272,6 @@ Daily,another,something else,shii teinei,
 Daily,second,second thing,shii teinei,
 Daily,second,second things,eshyaa teinyeh,
 Daily,alone,She said to herself.,2aalet la7aalaa,
+Daily,another,another place,ma7al teinyeh,
 People,people,in the world there are a lot of people,be l-3aalam fii ktiir 3aalam,
 People,world,in the world there are a lot of people,be l-3aalam fii ktiir 3aalam,
