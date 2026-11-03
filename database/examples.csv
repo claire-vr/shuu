@@ -131,6 +131,7 @@ Conjunctions & adverbs,,after sunrise,ba3ed shuruu2e shshames,
 Conjunctions & adverbs,,as soon as possible,be a2rab wa2et (mumken),
 Conjunctions & adverbs,in order not to (+ inf.),in order not to study,ta maa edrus,
 Conjunctions & adverbs,(verb +) that,I’m sure that Claude is ready,anaa akiideh enno Claude khalaset,
+Conjunctions & adverbs,when,when it’s hot,lammaa ykuun fii shoob,
 Random,,My boyfriend is also the landlord of my house.,Saahbei kamein Saahebe lbeit.,
 Random,,There is no one at home,maa fii 7adaa be l-beit,
 Random,,"When she drinks a lot of water, she doesn’t eat a lot.","bass teshrab ktiir mayy, maa beikul ktiir.",
@@ -192,6 +193,8 @@ Times,,5 minutes before us,be khamset da2aaye2 ablnaa,
 Times,,"Every day, or two days a week?","kell yoom, aw yawmein be l usbuu3?",
 Times,week,in 1 week,ba3ed jem3eh / ba3ed usbu3,
 Times,time,she is on time,betkuun 3ala l-wa2et,
+Times,spring,spring fruits,fweikeh r-rabii3iiyeh,
+Times,fall,autumn clothes,tyeib l-khariifiiyeh,
 Food,,I want one kilo of apples,baddei kilo teffei7,
 Food,,I want 3 apples,baddei tleit teffei7eit,
 Food,,slice of bread,uT3et khebezz,
@@ -229,7 +232,7 @@ Verbs,to come,I’m coming to Claude's tomorrow.,anaa jeiyei la3end Claude bukra
 Verbs,to come,From which place is Marwan coming from today?,men 3end miin jeiyei Marwan lyoom?,active participle
 Verbs,to come,He's coming from the teacher's.,jeiyei men 3end l esteiz.,active participle
 Verbs,to come,anyone can come.,miin maa kein fiih yejei.,infinitive
-Verbs,to return,I will go back home in an hour.,reij3ah 3ala lbeit ba3ed sei3ah.,active participle
+Verbs,to return / to come back / to do again,I will go back home in an hour.,reij3ah 3ala lbeit ba3ed sei3ah.,active participle
 Verbs,to arrive,I have arrived late to class many times.,waaSel ktiir marraat 3ala SSaff m2akhkhar.,active participle
 Verbs,to walk,ça ne marche pas,mesh meishei,active participle
 Verbs,to practice,we are in need of practicing speaking,be 7aajeh la netmarran 3ala l7akei,infinitive
@@ -243,6 +246,9 @@ Verbs,to offer / to apply / to move forward,I offer to you (m),b2addimlak,presen
 Verbs,to offer / to apply / to move forward,I offer to you (f),b2addimlek,present continuous
 Verbs,to offer / to apply / to move forward,I offer to you (pl),b2addimlikon,present continuous
 Verbs,to offer / to apply / to move forward,you offer me,bet2addameilei,present continuous
+Verbs,to look at,What did you (pl) look at?,3ala shuu tfarrajtoo?,present perfect
+Verbs,to wash,I did the laundry.,ghassalet l-ghasiil,present perfect
+Verbs,should,I should have / I needed to (+ verb),kein leizem (+ verb),present perfect
 Daily,last / end,the last cookies,eikher cookies,
 Daily,importance,the important,le mhemm,
 Daily,importance,most important,ahamm,
@@ -253,5 +259,6 @@ Daily,another,other things,gheir eshyaa,
 Daily,another,something else,shii teinei,
 Daily,second,second thing,shii teinei,
 Daily,second,second things,eshyaa teinyeh,
+Daily,I'm in need of,I was in need of,kenet be 7aajeh la,present perfect
 People,people,in the world there are a lot of people,be l-3aalam fii ktiir 3aalam,
 People,world,in the world there are a lot of people,be l-3aalam fii ktiir 3aalam,

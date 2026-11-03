@@ -900,6 +900,15 @@ to do / to make,imperative,entoo,3meloo
 to do / to make,active participle,"male, singular",3eimel
 to do / to make,active participle,"female, singular",3eimleh
 to do / to make,active participle,plural,3eimliin
+to do / to make,present perfect,infinitive,3emel
+to do / to make,present perfect,anaa,3melet
+to do / to make,present perfect,enta,3melet
+to do / to make,present perfect,ente,3melte
+to do / to make,present perfect,huuwe,3amel
+to do / to make,present perfect,hiiye,3amlet
+to do / to make,present perfect,nehna,3melnaa
+to do / to make,present perfect,entoo,3meltoo
+to do / to make,present perfect,henne,3emloo
 to do / to make / to use,present continuous,anaa,bseiwei
 to do / to make / to use,present continuous,enta,betseiwei
 to do / to make / to use,present continuous,ente,betseiwei
@@ -908,16 +917,25 @@ to do / to make / to use,present continuous,hiiye,betseiwei
 to do / to make / to use,present continuous,nehna,menseiwei
 to do / to make / to use,present continuous,entoo,betseiwoo
 to do / to make / to use,present continuous,henne,beseiwoo
+to do / to make / to use,present perfect,infinitive,seiwa
 to show,present perfect,anaa,farja
-to look at,present continuous,anaa,betfarraj 3ala
-to look at,present continuous,enta,btetfarraj 3ala
-to look at,present continuous,ente,btetfarrajei 3ala
-to look at,present continuous,huuwe,byetfarraj 3ala
-to look at,present continuous,hiiye,btetfarraj 3ala
-to look at,present continuous,nehna,mnetfarraj 3ala
-to look at,present continuous,entoo,btetfarrajoo 3ala
-to look at,present continuous,henne,byetfarrajoo 3ala
-to look at,present continuous,anaa,betfarraj
+to look at,present continuous,anaa,betfarraj (3ala)
+to look at,present continuous,enta,btetfarraj (3ala)
+to look at,present continuous,ente,btetfarrajei (3ala)
+to look at,present continuous,huuwe,byetfarraj (3ala)
+to look at,present continuous,hiiye,btetfarraj (3ala)
+to look at,present continuous,nehna,mnetfarraj (3ala)
+to look at,present continuous,entoo,btetfarrajoo (3ala)
+to look at,present continuous,henne,byetfarrajoo (3ala)
+to look at,present perfect,infinitive,tfarraj (3ala)
+to look at,present perfect,anaa,tfarrajet (3ala)
+to look at,present perfect,enta,tfarrajet (3ala)
+to look at,present perfect,ente,tfarrajte (3ala)
+to look at,present perfect,huuwe,tfarraj (3ala)
+to look at,present perfect,hiiye,tfarrajet (3ala)
+to look at,present perfect,nehna,tfarrajnaa (3ala)
+to look at,present perfect,entoo,tfarrajtoo (3ala)
+to look at,present perfect,henne,tfarrajoo (3ala)
 to ride,present continuous,anaa,berkab
 to ride,present continuous,enta,bterkab
 to ride,present continuous,ente,btekabei
@@ -926,6 +944,7 @@ to ride,present continuous,hiiye,bterkab
 to ride,present continuous,nehna,mnerkab
 to ride,present continuous,entoo,bterkaboo
 to ride,present continuous,henne,byerkaboo
+to ride,present perfect,infinitive,rekeb
 to spend (time),present continuous,anaa,bmaDDei
 to spend (time),present continuous,enta,betmaDDei
 to spend (time),present continuous,ente,betmaDDei
@@ -934,6 +953,7 @@ to spend (time),present continuous,hiiye,bemaDDei
 to spend (time),present continuous,nehna,menmaDDei
 to spend (time),present continuous,entoo,betmaDDoo
 to spend (time),present continuous,henne,bemaDDoo
+to spend (time),present perfect,infinitive,maDDa (wa2et)
 to meet,present continuous,anaa,belte2ei
 to meet,present continuous,enta,btelte2ei
 to meet,present continuous,ente,btelte2ei
@@ -942,6 +962,7 @@ to meet,present continuous,hiiye,btelte2ei
 to meet,present continuous,nehna,mnelte2ei
 to meet,present continuous,entoo,btelte2oo
 to meet,present continuous,henne,byelte2oo
+to meet,present perfect,infinitive,lte2
 to rest,present continuous,anaa,bertei7
 to rest,present continuous,enta,btertei7
 to rest,present continuous,ente,btertei7ei
@@ -950,9 +971,20 @@ to rest,present continuous,hiiye,btertei7
 to rest,present continuous,nehna,mnertei7
 to rest,present continuous,entoo,btertei7oo
 to rest,present continuous,henne,byertei7oo
+to rest,present perfect,infinitive,rtei7
+to rest,present perfect,anaa,rte7et
+to rest,present perfect,enta,rte7et
+to rest,present perfect,ente,rte7te
+to rest,present perfect,huuwe,rtei7
+to rest,present perfect,hiiye,rtei7et
+to rest,present perfect,nehna,rte7naa
+to rest,present perfect,entoo,rte7too
+to rest,present perfect,henne,rtei7oo
 to wait,active participle,"male, singular",naaTer
 to wait,active participle,"female, singular",naaTrah
 to wait,active participle,plural,naaTriin
+to wait,present perfect,infinitive,naTar
+to wait,present continuous,anaa,bunTor
 to hear / to listen,present continuous,anaa,besma3
 to hear / to listen,present continuous,enta,btesma3
 to hear / to listen,present continuous,ente,btesma3ei
@@ -989,6 +1021,7 @@ to remember,present continuous,nehna,mnetzakkar
 to remember,present continuous,entoo,btetzakkaroo
 to remember,present continuous,henne,byetzakkaroo
 to rent,present continuous,anaa,besta2jer
+to rent,present perfect,infinitive,sta2jar
 to take care of / to be interested in,present continuous,anaa,behtamm
 to take care of / to be interested in,present continuous,hiiye,btehtamm
 to open,present continuous,anaa,befta7
@@ -999,13 +1032,23 @@ to open,present continuous,hiiye,btefta7
 to open,present continuous,nehna,mnefta7
 to open,present continuous,entoo,btefta7oo
 to open,present continuous,henne,byefta7oo
+to open,present perfect,infinitive,fata7
 to fry,active participle,"male, singular",2alei
 to grill,present continuous,enta,bteshwei
 to grill,active participle,"male, singular",shawei
-to speak,present continuous,anaa,be7kei
-to speak,active participle,"male, singular",7akei
-to speak,active participle,"female, singular",7eikyeh
-to speak,active participle,plural,7eikyiin
+to speak / to talk,present continuous,anaa,be7kei
+to speak / to talk,active participle,"male, singular",7akei
+to speak / to talk,active participle,"female, singular",7eikyeh
+to speak / to talk,active participle,plural,7eikyiin
+to speak / to talk,present perfect,infinitive,7aka / 7ekei
+to speak / to talk,present perfect,anaa,7akeit / 7kiit
+to speak / to talk,present perfect,enta,7akeit / 7kiit
+to speak / to talk,present perfect,ente,7akayte / 7kiite
+to speak / to talk,present perfect,huuwe,7aka / 7ekei
+to speak / to talk,present perfect,hiiye,7aket / 7eket
+to speak / to talk,present perfect,nehna,7akaynaa / 7kiinaa
+to speak / to talk,present perfect,entoo,7akaytoo / 7kiitoo
+to speak / to talk,present perfect,henne,7akoo / 7ekoo
 to forget,present continuous,anaa,bensa
 to forget,present continuous,enta,btensa
 to forget,present continuous,ente,btensei
@@ -1015,6 +1058,7 @@ to forget,present continuous,nehna,mnensa
 to forget,present continuous,entoo,btensoo
 to forget,present continuous,henne,byensoo
 to forget,present perfect,anaa,nsiit
+to forget,present perfect,infinitive,nesei
 to move / to cheat / to copy,present continuous,anaa,ben2ul
 to move / to cheat / to copy,present continuous,enta,bten2ul
 to move / to cheat / to copy,present continuous,ente,btene2lei
@@ -1023,6 +1067,7 @@ to move / to cheat / to copy,present continuous,hiiye,bten2ul
 to move / to cheat / to copy,present continuous,nehna,mnen2ul
 to move / to cheat / to copy,present continuous,entoo,btene2loo
 to move / to cheat / to copy,present continuous,henne,byene2loo
+to move / to cheat / to copy,present perfect,infinitive,na2al
 to fail,present continuous,anaa,bus2uT
 to fail,present continuous,enta,btus2uT
 to fail,present continuous,ente,btusu2Tei
@@ -1034,8 +1079,15 @@ to fail,present continuous,henne,byusu2Too
 to fail,present perfect,infinitive,sa2at
 to succeed,present perfect,infinitive,naja7
 to register (in),present continuous,anaa,betsajjal (be)
-to apply / to offer / to move forward,present continuous,anaa,b2addem
 to be (specific use),present perfect,infinitive,kein
+to be (specific use),present perfect,anaa,kenet
+to be (specific use),present perfect,enta,kenet
+to be (specific use),present perfect,ente,kente
+to be (specific use),present perfect,huuwe,kein
+to be (specific use),present perfect,hiiye,keinet
+to be (specific use),present perfect,nehna,kennaa
+to be (specific use),present perfect,entoo,kentoo
+to be (specific use),present perfect,henne,keinoo
 to be (specific use),present continuous,anaa,bkuun
 to be (specific use),present continuous,enta,betkuun
 to be (specific use),present continuous,ente,betkuunei
@@ -1060,6 +1112,15 @@ to want,present continuous,hiiye,baddaa
 to want,present continuous,nehna,baddnaa
 to want,present continuous,entoo,baddkon
 to want,present continuous,henne,baddon
+to want,present perfect,infinitive,kein badd
+to want,present perfect,anaa,kein baddei
+to want,present perfect,enta,kein baddak
+to want,present perfect,ente,kein baddek
+to want,present perfect,huuwe,kein baddoo
+to want,present perfect,hiiye,kein baddaa
+to want,present perfect,nehna,kein baddnaa
+to want,present perfect,entoo,kein baddkon
+to want,present perfect,henne,kein baddon
 to have,present continuous,anaa,3endei
 to have,present continuous,enta,3endak
 to have,present continuous,ente,3endek
@@ -1068,6 +1129,15 @@ to have,present continuous,hiiye,3endaa
 to have,present continuous,nehna,3en(d)naa
 to have,present continuous,entoo,3endkon
 to have,present continuous,henne,3endon
+to have,present perfect,infinitive,kein 3end
+to have,present perfect,anaa,kein 3endei
+to have,present perfect,enta,kein 3endak
+to have,present perfect,ente,kein 3endek
+to have,present perfect,huuwe,kein 3endoo
+to have,present perfect,hiiye,kein 3endaa
+to have,present perfect,nehna,kein 3endnaa
+to have,present perfect,entoo,kein 3endkon
+to have,present perfect,henne,kein 3endon
 can,present continuous,anaa,fiinei/fiiyei
 can,present continuous,enta,fiik
 can,present continuous,ente,fiike
@@ -1076,6 +1146,15 @@ can,present continuous,hiiye,feyaa
 can,present continuous,nehna,fiinaa
 can,present continuous,entoo,fiikon
 can,present continuous,henne,feyon
+can,present perfect,infinitive,kein fii
+can,present perfect,anaa,kein fiinei
+can,present perfect,enta,kein fiik
+can,present perfect,ente,kein fiike
+can,present perfect,huuwe,kein feyoo
+can,present perfect,hiiye,kein feyaa
+can,present perfect,nehna,kein fiinaa
+can,present perfect,entoo,kein fiikon
+can,present perfect,henne,kein feyon
 should,present continuous,anaa,leizem
 should,present continuous,enta,leizem
 should,present continuous,ente,leizem
@@ -1084,6 +1163,7 @@ should,present continuous,hiiye,leizem
 should,present continuous,nehna,leizem
 should,present continuous,entoo,leizem
 should,present continuous,henne,leizem
+should,present perfect,infinitive,kein leizem
 to know,present continuous,anaa,ba3ref
 to know,present continuous,enta,bta3ref
 to know,present continuous,ente,bta3erfei
@@ -1092,6 +1172,7 @@ to know,present continuous,hiiye,bta3ref
 to know,present continuous,nehna,mna3ref
 to know,present continuous,entoo,bta3erfoo
 to know,present continuous,henne,bya3erfoo
+to know,present perfect,infinitive,3eref
 to give,present continuous,anaa,ba3Tei
 to give,present continuous,enta,bta3Tei
 to give,present continuous,ente,bta3Tei
@@ -1103,6 +1184,7 @@ to give,present continuous,henne,bya3Too
 to give,imperative,enta,3Tii
 to give,imperative,ente,3Tii
 to give,imperative,entoo,3Too
+to give,present perfect,infinitive,3aTa
 to give me,present continuous,enta,bta3Tiinei
 to give me,present continuous,ente,bta3Tiinei
 to give me,present continuous,entoo,bta3Tuunei
@@ -1117,6 +1199,7 @@ to cook,present continuous,hiiye,btuTbukh
 to cook,present continuous,nehna,mnuTbukh
 to cook,present continuous,entoo,btuTubkhoo
 to cook,present continuous,henne,byuTubkhoo
+to cook,present perfect,infinitive,Tabakh
 to chop,present continuous,anaa,bufrum
 to chop,present continuous,enta,btufrum
 to chop,present continuous,ente,btufurmei
@@ -1125,6 +1208,7 @@ to chop,present continuous,hiiye,btufrum
 to chop,present continuous,nehna,mnufrum
 to chop,present continuous,entoo,btufurmoo
 to chop,present continuous,henne,byufurmoo
+to chop,present perfect,infinitive,faram
 to go up / to get on,present continuous,anaa,buTla3
 to go up / to get on,present continuous,enta,btuTla3
 to go up / to get on,present continuous,ente,btuTla3ei
@@ -1136,6 +1220,15 @@ to go up / to get on,present continuous,henne,byuTla3oo
 to go up / to get on,active participle,"male, singular",Taale3
 to go up / to get on,active participle,"female, singular",Taal3ah
 to go up / to get on,active participle,plural,Taal3iin
+to go up / to get on,present perfect,infinitive,Tule3
+to go up / to get on,present perfect,anaa,Tlu3et
+to go up / to get on,present perfect,enta,Tlu3et
+to go up / to get on,present perfect,ente,Tlu3te
+to go up / to get on,present perfect,huuwe,Tule3
+to go up / to get on,present perfect,hiiye,Tul3et
+to go up / to get on,present perfect,nehna,Tlu3naa
+to go up / to get on,present perfect,entoo,Tlu3too
+to go up / to get on,present perfect,henne,Tul3oo
 to go down / to get off,present continuous,anaa,benzal
 to go down / to get off,present continuous,enta,btenzal
 to go down / to get off,present continuous,ente,btenzalei
@@ -1147,6 +1240,15 @@ to go down / to get off,present continuous,henne,byenzaloo
 to go down / to get off,active participle,"male, singular",neizel
 to go down / to get off,active participle,"female, singular",neizleh
 to go down / to get off,active participle,plural,neizliin
+to go down / to get off,present perfect,infinitive,nezel
+to go down / to get off,present perfect,anaa,nzelet
+to go down / to get off,present perfect,enta,nzelet
+to go down / to get off,present perfect,ente,nzelte
+to go down / to get off,present perfect,huuwe,nezel
+to go down / to get off,present perfect,hiiye,nezlet
+to go down / to get off,present perfect,nehna,nzelnaa
+to go down / to get off,present perfect,entoo,nzeltoo
+to go down / to get off,present perfect,henne,nezloo
 to travel,present continuous,anaa,bseifer
 to travel,present continuous,enta,betseifer
 to travel,present continuous,ente,betseifrei
@@ -1158,6 +1260,7 @@ to travel,present continuous,henne,beseifroo
 to travel,active participle,"male, singular",mseifer
 to travel,active participle,"female, singular",mseifreh
 to travel,active participle,plural,mseifriin
+to travel,present perfect,infinitive,seifar
 to ask / to order,present continuous,anaa,buTlub
 to ask / to order,present continuous,enta,btuTlub
 to ask / to order,present continuous,ente,btuTulbei
@@ -1166,6 +1269,7 @@ to ask / to order,present continuous,hiiye,btuTlub
 to ask / to order,present continuous,nehna,mnuTlub
 to ask / to order,present continuous,entoo,btuTulboo
 to ask / to order,present continuous,henne,byuTulboo
+to ask / to order,present perfect,infinitive,Talab
 to dance,present continuous,anaa,bur2uS
 to dance,present continuous,enta,btur2uS
 to dance,present continuous,ente,bturu2Sei
@@ -1174,6 +1278,7 @@ to dance,present continuous,hiiye,btur2uS
 to dance,present continuous,nehna,mnur2uS
 to dance,present continuous,entoo,bturu2Soo
 to dance,present continuous,henne,byuru2Soo
+to dance,present perfect,infinitive,ra2as
 to work,present continuous,anaa,beshteghel
 to work,present continuous,enta,bteshteghel
 to work,present continuous,ente,bteshteghlei
@@ -1182,6 +1287,15 @@ to work,present continuous,hiiye,bteshteghel
 to work,present continuous,nehna,mneshteghel
 to work,present continuous,entoo,bteshteghloo
 to work,present continuous,henne,byeshteghloo
+to work,present perfect,infinitive,shtaghal
+to work,present perfect,anaa,shtaghalet
+to work,present perfect,enta,shtaghalet
+to work,present perfect,ente,shtaghalte
+to work,present perfect,huuwe,shtaghal
+to work,present perfect,hiiye,shtaghalet
+to work,present perfect,nehna,shtaghalnaa
+to work,present perfect,entoo,shtaghaltoo
+to work,present perfect,henne,shtaghaloo
 to write,present continuous,anaa,bektub
 to write,present continuous,enta,btektub
 to write,present continuous,ente,bteketbei
@@ -1193,6 +1307,7 @@ to write,present continuous,henne,byeketboo
 to write,active participle,"male, singular",keiteb
 to write,active participle,"female, singular",keitbeh
 to write,active participle,plural,keitbiin
+to write,present perfect,infinitive,katab
 to study,present continuous,anaa,bedrus
 to study,present continuous,enta,btedrus
 to study,present continuous,ente,btedersei
@@ -1204,6 +1319,15 @@ to study,present continuous,henne,byedersoo
 to study,active participle,"male, singular",deires
 to study,active participle,"female, singular",deirseh
 to study,active participle,plural,deirsiin
+to study,present perfect,infinitive,daras
+to study,present perfect,anaa,daraset
+to study,present perfect,enta,daraset
+to study,present perfect,ente,daraste
+to study,present perfect,huuwe,daras
+to study,present perfect,hiiye,daraset
+to study,present perfect,nehna,darasnaa
+to study,present perfect,entoo,darastoo
+to study,present perfect,henne,darasoo
 to break,present continuous,anaa,beksur
 to break,present continuous,enta,bteksur
 to break,present continuous,ente,btekesrei
@@ -1212,6 +1336,7 @@ to break,present continuous,hiiye,bteksur
 to break,present continuous,nehna,mneksur
 to break,present continuous,entoo,btekesroo
 to break,present continuous,henne,byekesroo
+to break,present perfect,infinitive,kasar
 to drink,present continuous,anaa,beshrab
 to drink,present continuous,enta,bteshrab
 to drink,present continuous,ente,bteshrabei
@@ -1223,6 +1348,7 @@ to drink,present continuous,henne,byeshraboo
 to drink,active participle,"male, singular",sheireb
 to drink,active participle,"female, singular",sheirbeh
 to drink,active participle,plural,sheirbiin
+to drink,present perfect,infinitive,shereb
 to eat,present continuous,anaa,beikul
 to eat,present continuous,enta,bteikul
 to eat,present continuous,ente,bteiklei
@@ -1237,6 +1363,15 @@ to eat,imperative,entoo,keloo
 to eat,active participle,"male, singular",(m)eikel
 to eat,active participle,"female, singular",(m)eikleh
 to eat,active participle,plural,(m)eikliin
+to eat,present perfect,infinitive,akal
+to eat,present perfect,anaa,akalet
+to eat,present perfect,enta,akalet
+to eat,present perfect,ente,akalte
+to eat,present perfect,huuwe,akal
+to eat,present perfect,hiiye,akalet
+to eat,present perfect,nehna,akalnaa
+to eat,present perfect,entoo,akaltoo
+to eat,present perfect,henne,akaloo
 to take,present continuous,anaa,beikhud
 to take,present continuous,enta,bteikhud
 to take,present continuous,ente,bteikhdei
@@ -1256,6 +1391,7 @@ to live,present continuous,henne,byeseknoo
 to live,active participle,"male, singular",seiken
 to live,active participle,"female, singular",seikneh
 to live,active participle,plural,seikniin
+to live,present perfect,infinitive,sakan
 to feel (suffocated),present continuous,anaa,bduukh
 to feel (suffocated),present continuous,enta,betduukh
 to feel (suffocated),present continuous,ente,betduukhei
@@ -1264,6 +1400,7 @@ to feel (suffocated),present continuous,hiiye,betduukh
 to feel (suffocated),present continuous,nehna,menduukh
 to feel (suffocated),present continuous,entoo,betduukhoo
 to feel (suffocated),present continuous,henne,beduukhoo
+to feel (suffocated),present perfect,infinitive,deikh
 to feel (general),present continuous,anaa,b7ess
 to feel (general),present continuous,enta,bet7ess
 to feel (general),present continuous,ente,bet7essei
@@ -1272,6 +1409,7 @@ to feel (general),present continuous,hiiye,bet7ess
 to feel (general),present continuous,nehna,men7ess
 to feel (general),present continuous,entoo,bet7essoo
 to feel (general),present continuous,henne,be7essoo
+to feel (general),present perfect,infinitive,7ass
 to say,present continuous,anaa,b2uul
 to say,present continuous,enta,bet2uul
 to say,present continuous,ente,bet2uulei
@@ -1280,6 +1418,7 @@ to say,present continuous,hiiye,bet2uul
 to say,present continuous,nehna,men2uul
 to say,present continuous,entoo,bet2uuloo
 to say,present continuous,henne,be2uuloo
+to say,present perfect,infinitive,2aal
 to bake,present continuous,anaa,bekhbuz
 to bake,present continuous,enta,btekhbuz
 to bake,present continuous,ente,btekhebzei
@@ -1288,6 +1427,7 @@ to bake,present continuous,hiiye,btekhbuz
 to bake,present continuous,nehna,mnekhbuz
 to bake,present continuous,entoo,btekhebzoo
 to bake,present continuous,henne,byekhebzoo
+to bake,present perfect,infinitive,khabaz
 to lose,present continuous,anaa,bekhsar
 to lose,present continuous,enta,btekhsar
 to lose,present continuous,ente,btekhsarei
@@ -1296,6 +1436,7 @@ to lose,present continuous,hiiye,btekhsar
 to lose,present continuous,nehna,mnekhsar
 to lose,present continuous,entoo,btekhsaroo
 to lose,present continuous,henne,byekhsaroo
+to lose,present perfect,infinitive,kheser
 to buy,present continuous,anaa,beshterei
 to buy,present continuous,enta,bteshterei
 to buy,present continuous,ente,bteshterei
@@ -1304,6 +1445,15 @@ to buy,present continuous,hiiye,bteshterei
 to buy,present continuous,nehna,mneshterei
 to buy,present continuous,entoo,bteshteroo
 to buy,present continuous,henne,byeshteroo
+to buy,present perfect,infinitive,shtara
+to buy,present perfect,anaa,shtareit
+to buy,present perfect,enta,shtareit
+to buy,present perfect,ente,shtarayte
+to buy,present perfect,huuwe,shtara
+to buy,present perfect,hiiye,shtaret
+to buy,present perfect,nehna,shtaraynaa
+to buy,present perfect,entoo,shtaraytoo
+to buy,present perfect,henne,shtaroo
 to pay,present continuous,anaa,bedfa3
 to pay,present continuous,enta,btedfa3
 to pay,present continuous,ente,btetfa3ei
@@ -1315,6 +1465,7 @@ to pay,present continuous,henne,byedfa3oo
 to pay,active participle,"male, singular",deife3
 to pay,active participle,"female, singular",deif3ah
 to pay,active participle,plural,deif3iin
+to pay,present perfect,infinitive,dafa3
 to spend (money),present continuous,anaa,buSruf
 to spend (money),present continuous,enta,btuSruf
 to spend (money),present continuous,ente,btuSurfei
@@ -1323,6 +1474,7 @@ to spend (money),present continuous,hiiye,btuSruf
 to spend (money),present continuous,nehna,mnuSruf
 to spend (money),present continuous,entoo,btuSurfoo
 to spend (money),present continuous,henne,byuSurfoo
+to spend (money),present perfect,infinitive,Saraf
 to come,present continuous,anaa,bejei
 to come,present continuous,enta,btejei
 to come,present continuous,ente,btejei
@@ -1334,17 +1486,35 @@ to come,present continuous,henne,byejoo
 to come,active participle,"male, singular",jeiyei
 to come,active participle,"female, singular",jeiyeh
 to come,active participle,plural,jeiyiin
-to return,present continuous,anaa,berja3
-to return,present continuous,enta,bterja3
-to return,present continuous,ente,bterja3ei
-to return,present continuous,huuwe,byerja3
-to return,present continuous,hiiye,bterja3
-to return,present continuous,nehna,mnerja3
-to return,present continuous,entoo,bterja3oo
-to return,present continuous,henne,byerja3oo
-to return,active participle,"male, singular",reije3
-to return,active participle,"female, singular",reij3ah
-to return,active participle,plural,reij3iin
+to come,present perfect,infinitive,eja
+to come,present perfect,anaa,jiit
+to come,present perfect,enta,jiit
+to come,present perfect,ente,jiite
+to come,present perfect,huuwe,eja
+to come,present perfect,hiiye,ejet
+to come,present perfect,nehna,jiinaa
+to come,present perfect,entoo,jiitoo
+to come,present perfect,henne,ejoo
+to return / to come back / to do again,present continuous,anaa,berja3
+to return / to come back / to do again,present continuous,enta,bterja3
+to return / to come back / to do again,present continuous,ente,bterja3ei
+to return / to come back / to do again,present continuous,huuwe,byerja3
+to return / to come back / to do again,present continuous,hiiye,bterja3
+to return / to come back / to do again,present continuous,nehna,mnerja3
+to return / to come back / to do again,present continuous,entoo,bterja3oo
+to return / to come back / to do again,present continuous,henne,byerja3oo
+to return / to come back / to do again,active participle,"male, singular",reije3
+to return / to come back / to do again,active participle,"female, singular",reij3ah
+to return / to come back / to do again,active participle,plural,reij3iin
+to return / to come back / to do again,present perfect,infinitive,reje3
+to return / to come back / to do again,present perfect,anaa,rje3et
+to return / to come back / to do again,present perfect,enta,rje3et
+to return / to come back / to do again,present perfect,ente,rje3te
+to return / to come back / to do again,present perfect,huuwe,reje3
+to return / to come back / to do again,present perfect,hiiye,rej3et
+to return / to come back / to do again,present perfect,nehna,rje3naa
+to return / to come back / to do again,present perfect,entoo,rje3too
+to return / to come back / to do again,present perfect,henne,rej3oo
 to arrive,present continuous,anaa,buuSal
 to arrive,present continuous,enta,btuuSal
 to arrive,present continuous,ente,btuuSalei
@@ -1356,6 +1526,15 @@ to arrive,present continuous,henne,byuuSaloo
 to arrive,active participle,"male, singular",waaSel
 to arrive,active participle,"female, singular",waaSleh
 to arrive,active participle,plural,waaSliin
+to arrive,present perfect,infinitive,wuSel
+to arrive,present perfect,anaa,wSulet
+to arrive,present perfect,enta,wSulet
+to arrive,present perfect,ente,wSulte
+to arrive,present perfect,huuwe,wuSel
+to arrive,present perfect,hiiye,wuSlet
+to arrive,present perfect,nehna,wSulnaa
+to arrive,present perfect,entoo,wSultoo
+to arrive,present perfect,henne,wuSloo
 to leave,present continuous,anaa,befell
 to leave,present continuous,enta,betfell
 to leave,present continuous,ente,betfellei
@@ -1367,18 +1546,37 @@ to leave,present continuous,henne,befelloo
 to leave,active participle,"male, singular",feilel
 to leave,active participle,"female, singular",feilleh
 to leave,active participle,plural,feilliin
-to leave (the bed),present continuous,anaa,b2uum
-to leave (the bed),present continuous,enta,bet2uum
-to leave (the bed),present continuous,ente,bet2uumei
-to leave (the bed),present continuous,huuwe,be2uum
-to leave (the bed),present continuous,hiiye,bet2uum
-to leave (the bed),present continuous,nehna,men2uum
-to leave (the bed),present continuous,entoo,bet2uumoo
-to leave (the bed),present continuous,henne,be2uumoo
+to leave,present perfect,infinitive,fell
+to leave,present perfect,anaa,falleit
+to leave,present perfect,enta,falleit
+to leave,present perfect,ente,fallayte
+to leave,present perfect,huuwe,fell
+to leave,present perfect,hiiye,fellet
+to leave,present perfect,nehna,fallaynaa
+to leave,present perfect,entoo,fallaytoo
+to leave,present perfect,henne,falloo
+to get up,present continuous,anaa,b2uum
+to get up,present continuous,enta,bet2uum
+to get up,present continuous,ente,bet2uumei
+to get up,present continuous,huuwe,be2uum
+to get up,present continuous,hiiye,bet2uum
+to get up,present continuous,nehna,men2uum
+to get up,present continuous,entoo,bet2uumoo
+to get up,present continuous,henne,be2uumoo
+to get up,present perfect,infinitive,2aam
 to walk,present continuous,anaa,bemshei
 to walk,active participle,"male, singular",meishei
 to walk,active participle,"female, singular",meishyeh
 to walk,active participle,plural,meishyiin
+to walk,present perfect,infinitive,meshei
+to walk,present perfect,anaa,mshiit
+to walk,present perfect,enta,mshiit
+to walk,present perfect,ente,mshiite
+to walk,present perfect,huuwe,meshei
+to walk,present perfect,hiiye,meshet
+to walk,present perfect,nehna,mshiinaa
+to walk,present perfect,entoo,mshiitoo
+to walk,present perfect,henne,meshoo
 to scream,present continuous,anaa,buSrukh
 to scream,present continuous,enta,btuSrukh
 to scream,present continuous,ente,btuSurkhei
@@ -1387,6 +1585,7 @@ to scream,present continuous,hiiye,btuSrukh
 to scream,present continuous,nehna,mnuSrukh
 to scream,present continuous,entoo,btuSurkhoo
 to scream,present continuous,henne,byuSurkhoo
+to scream,present perfect,infinitive,Sarakh
 to get smaller,present continuous,anaa,buzghar
 to get smaller,present continuous,enta,btuzghar
 to get smaller,present continuous,ente,btuzgharei
@@ -1395,6 +1594,7 @@ to get smaller,present continuous,hiiye,btuzghar
 to get smaller,present continuous,nehna,mnuzghar
 to get smaller,present continuous,entoo,btuzgharoo
 to get smaller,present continuous,henne,byuzgharoo
+to get smaller,present perfect,infinitive,zugher
 to paint the walls,present continuous,anaa,buTrush
 to paint the walls,present continuous,enta,btuTrush
 to paint the walls,present continuous,ente,btuTurshei
@@ -1403,6 +1603,7 @@ to paint the walls,present continuous,hiiye,btuTrush
 to paint the walls,present continuous,nehna,mnuTrush
 to paint the walls,present continuous,entoo,btuTurshoo
 to paint the walls,present continuous,henne,byuTurshoo
+to paint the walls,present perfect,infinitive,Tarash
 to steal,present continuous,anaa,besru2
 to steal,present continuous,enta,btesru2
 to steal,present continuous,ente,bteser2ei
@@ -1411,6 +1612,7 @@ to steal,present continuous,hiiye,btesru2
 to steal,present continuous,nehna,mnesru2
 to steal,present continuous,entoo,bteser2oo
 to steal,present continuous,henne,byeser2oo
+to steal,present perfect,infinitive,sara2
 to prefer,present continuous,anaa,bfaDDel
 to prefer,present continuous,enta,betfaDDel
 to prefer,present continuous,ente,betfaDDelei
@@ -1419,6 +1621,7 @@ to prefer,present continuous,hiiye,betfaDDel
 to prefer,present continuous,nehna,menfaDDel
 to prefer,present continuous,entoo,betfaDDeloo
 to prefer,present continuous,henne,befaDDeloo
+to prefer,present perfect,infinitive,faDDal
 to clean,present continuous,anaa,bnaDDef
 to clean,present continuous,enta,betnaDDef
 to clean,present continuous,ente,betnaDDfei
@@ -1427,6 +1630,7 @@ to clean,present continuous,hiiye,betnaDDef
 to clean,present continuous,nehna,mennaDDef
 to clean,present continuous,entoo,betnaDDfoo
 to clean,present continuous,henne,benaDDfoo
+to clean,present perfect,infinitive,naDDaf
 to continue / to be enough,present continuous,anaa,bkaffei
 to continue / to be enough,present continuous,enta,betkaffe
 to continue / to be enough,present continuous,ente,betkaffei
@@ -1435,6 +1639,7 @@ to continue / to be enough,present continuous,hiiye,betkaffe
 to continue / to be enough,present continuous,nehna,menkaffe
 to continue / to be enough,present continuous,entoo,betkaffoo
 to continue / to be enough,present continuous,henne,bekaffoo
+to continue / to be enough,present perfect,infinitive,kaffa
 to wear,present continuous,anaa,belbus
 to wear,present continuous,enta,btelbus
 to wear,present continuous,ente,btelebsei
@@ -1443,6 +1648,7 @@ to wear,present continuous,hiiye,btelbus
 to wear,present continuous,nehna,mnelbus
 to wear,present continuous,entoo,btelebsoo
 to wear,present continuous,henne,byelebsoo
+to wear,present perfect,infinitive,lebes
 to practice,present continuous,anaa,betmarran
 to practice,present continuous,enta,btetmarran
 to practice,present continuous,ente,btetmarranei
@@ -1459,6 +1665,15 @@ to learn,present continuous,hiiye,btet3allam
 to learn,present continuous,nehna,mnet3allam
 to learn,present continuous,entoo,btet3allamoo
 to learn,present continuous,henne,byet3allamoo
+to learn,present perfect,infinitive,t3allam
+to learn,present perfect,anaa,t3allamet
+to learn,present perfect,enta,t3allamet
+to learn,present perfect,ente,t3allamte
+to learn,present perfect,huuwe,t3allam
+to learn,present perfect,hiiye,t3allamet
+to learn,present perfect,nehna,t3allamnaa
+to learn,present perfect,entoo,t3allamtoo
+to learn,present perfect,henne,t3allamoo
 to think,present continuous,anaa,bfakker
 to believe,present continuous,anaa,be3te2ed
 to sit,present continuous,anaa,be23ud
@@ -1466,6 +1681,7 @@ to sit,present continuous,hiiye,bte23ud
 to sit,active participle,"male, singular",2aa3ed
 to sit,active participle,"female, singular",2aa3deh
 to sit,active participle,plural,2aa3diin
+to sit,present perfect,infinitive,2a3ad
 to stand up,present continuous,anaa,buu2af
 to change,present continuous,ente,betshayyrei
 to bring / to get,present continuous,anaa,bjiib
@@ -1479,8 +1695,11 @@ to bring / to get,present continuous,henne,bejiiboo
 to bring / to get,active participle,"male, singular",jeiyeb
 to bring / to get,active participle,"female, singular",jeibeh
 to bring / to get,active participle,plural,jeiybiin
+to bring / to get,present perfect,infinitive,jeib
 to draw,present continuous,anaa,bersum
+to draw,present perfect,infinitive,rasam
 to apologize,present continuous,anaa,be3tezer
+to apologize,present perfect,infinitive,3tazar
 to be welcome,present continuous,enta,btekram
 to be welcome,present continuous,ente,btekramei
 to be welcome,present continuous,entoo,btekramoo
@@ -1494,6 +1713,7 @@ to go ahead,imperative,enta,tfaDDal
 to go ahead,imperative,ente,tfaDDalei
 to go ahead,imperative,entoo,tfaDDaloo
 to try,present continuous,anaa,bjarreb
+to try,present perfect,infinitive,jarrab
 to attempt,present continuous,anaa,b7aawel
 to attempt,present continuous,enta,bet7aawel
 to attempt,present continuous,ente,bet7aawlei
@@ -1502,6 +1722,7 @@ to attempt,present continuous,hiiye,bet7aawel
 to attempt,present continuous,nehna,men7aawel
 to attempt,present continuous,entoo,bet7aawloo
 to attempt,present continuous,henne,be7aawloo
+to attempt,present perfect,infinitive,7aawal
 to wake up,present continuous,anaa,bfii2
 to wake up,present continuous,enta,betfii2
 to wake up,present continuous,ente,betfii2ei
@@ -1510,6 +1731,15 @@ to wake up,present continuous,hiiye,betfii2
 to wake up,present continuous,nehna,menfii2
 to wake up,present continuous,entoo,betfii2oo
 to wake up,present continuous,henne,befii2oo
+to wake up,present perfect,infinitive,fei2
+to wake up,present perfect,anaa,fe2et
+to wake up,present perfect,enta,fe2et
+to wake up,present perfect,ente,fe2te
+to wake up,present perfect,huuwe,fei2
+to wake up,present perfect,hiiye,fei2et
+to wake up,present perfect,nehna,fe2naa
+to wake up,present perfect,entoo,fe2too
+to wake up,present perfect,henne,fei2oo
 to choose,present continuous,anaa,bekhtaar
 to choose,present continuous,enta,btekhtaar
 to choose,present continuous,ente,btekhtaarei
@@ -1518,6 +1748,15 @@ to choose,present continuous,hiiye,btekhtaar
 to choose,present continuous,nehna,mnekhtaar
 to choose,present continuous,entoo,btekhtaaroo
 to choose,present continuous,henne,byekhtaaroo
+to choose,present perfect,infinitive,khtaar
+to choose,present perfect,anaa,khtaret
+to choose,present perfect,enta,khtaret
+to choose,present perfect,ente,khtarte
+to choose,present perfect,huuwe,khtaar
+to choose,present perfect,hiiye,khtaaret
+to choose,present perfect,nehna,khtarnaa
+to choose,present perfect,entoo,khtartoo
+to choose,present perfect,henne,khtaroo
 to have breakfast,present continuous,anaa,betrawwa2
 to have breakfast,present continuous,enta,btetrawwa2
 to have breakfast,present continuous,ente,btetrawwa2ei
@@ -1534,6 +1773,15 @@ to have lunch,present continuous,hiiye,btetghadda
 to have lunch,present continuous,nehna,mnetghadda
 to have lunch,present continuous,entoo,btetghaddoo
 to have lunch,present continuous,henne,byetghaddoo
+to have lunch,present perfect,infinitive,tghadda
+to have lunch,present perfect,anaa,tghaddeit
+to have lunch,present perfect,enta,tghaddeit
+to have lunch,present perfect,ente,tghaddayte
+to have lunch,present perfect,huuwe,tghadda
+to have lunch,present perfect,hiiye,tghaddet
+to have lunch,present perfect,nehna,tghaddaynaa
+to have lunch,present perfect,entoo,tghaddaytoo
+to have lunch,present perfect,henne,tghaddoo
 to have dinner,present continuous,anaa,bet3ashsha
 to have dinner,present continuous,enta,btet3ashsha
 to have dinner,present continuous,ente,btet3ashshei
@@ -1542,6 +1790,15 @@ to have dinner,present continuous,hiiye,btet3ashsha
 to have dinner,present continuous,nehna,mnet3ashsha
 to have dinner,present continuous,entoo,btet3ashshoo
 to have dinner,present continuous,henne,byet3ashshoo
+to have dinner,present perfect,infinitive,t3ashsha
+to have dinner,present perfect,anaa,t3ashsheit
+to have dinner,present perfect,enta,t3ashsheit
+to have dinner,present perfect,ente,t3ashshayte
+to have dinner,present perfect,huuwe,t3ashsha
+to have dinner,present perfect,hiiye,t3ashshet
+to have dinner,present perfect,nehna,t3ashshaynaa
+to have dinner,present perfect,entoo,t3ashshaytoo
+to have dinner,present perfect,henne,t3ashshoo
 to start,present continuous,anaa,bballesh
 to start,present continuous,enta,betballesh
 to start,present continuous,ente,betballshei (inf: tballesh)
@@ -1550,6 +1807,7 @@ to start,present continuous,hiiye,betballesh
 to start,present continuous,nehna,menballesh
 to start,present continuous,entoo,betballshoo
 to start,present continuous,henne,beballshoo
+to start,present perfect,infinitive,ballash
 to put,present continuous,anaa,b7oTT
 to put,present continuous,enta,bet7oTT
 to put,present continuous,ente,bet7oTTei
@@ -1558,6 +1816,7 @@ to put,present continuous,hiiye,bet7oTT
 to put,present continuous,nehna,men7oTT
 to put,present continuous,entoo,bet7oTToo
 to put,present continuous,henne,be7oTToo
+to put,present perfect,infinitive,7aTT
 to see / to watch,present continuous,anaa,bshuuf
 to see / to watch,present continuous,enta,betshuuf
 to see / to watch,present continuous,ente,betshuufei
@@ -1566,6 +1825,15 @@ to see / to watch,present continuous,hiiye,betshuuf
 to see / to watch,present continuous,nehna,menshuuf
 to see / to watch,present continuous,entoo,betshuufoo
 to see / to watch,present continuous,henne,beshuufoo
+to see / to watch,present perfect,infinitive,sheif
+to see / to watch,present perfect,anaa,shefet
+to see / to watch,present perfect,enta,shefet
+to see / to watch,present perfect,ente,shefte
+to see / to watch,present perfect,huuwe,sheif
+to see / to watch,present perfect,hiiye,sheifet
+to see / to watch,present perfect,nehna,shefnaa
+to see / to watch,present perfect,entoo,sheftoo
+to see / to watch,present perfect,henne,sheifoo
 to end,present continuous,anaa,bukhlaS
 to end,present continuous,enta,btukhlaS
 to end,present continuous,ente,btukhlaSei
@@ -1574,6 +1842,7 @@ to end,present continuous,hiiye,btukhlaS
 to end,present continuous,nehna,mnukhlaS
 to end,present continuous,entoo,btukhlaSoo
 to end,present continuous,henne,byukhlaSoo
+to end,present perfect,infinitive,khalaS
 to finish,present continuous,anaa,bkhalleS
 to finish,present continuous,enta,betkhalleS
 to finish,present continuous,ente,betkhallSei
@@ -1582,6 +1851,7 @@ to finish,present continuous,hiiye,betkhalleS
 to finish,present continuous,nehna,menkhalleS
 to finish,present continuous,entoo,betkhallSoo
 to finish,present continuous,henne,bekhallSoo
+to finish,present perfect,infinitive,khallaS
 to be able to,present continuous,anaa,be2der
 to be able to,present continuous,enta,bte2der
 to be able to,present continuous,ente,bte2edrei
@@ -1593,6 +1863,7 @@ to be able to,present continuous,henne,bye2edroo
 to be able to,active participle,"male, singular",2aader
 to be able to,active participle,"female, singular",2aadrah
 to be able to,active participle,plural,2aadriin
+to be able to,present perfect,infinitive,2eder
 to read,present continuous,anaa,bu2raa
 to read,present continuous,enta,btu2raa
 to read,present continuous,ente,btu2rei
@@ -1601,6 +1872,15 @@ to read,present continuous,hiiye,btu2raa
 to read,present continuous,nehna,mnu2raa
 to read,present continuous,entoo,btu2roo
 to read,present continuous,henne,byu2roo
+to read,present perfect,infinitive,2araa / 2erei
+to read,present perfect,anaa,2areit / 2riit
+to read,present perfect,enta,2areit / 2riit
+to read,present perfect,ente,2arayte / 2riite
+to read,present perfect,huuwe,2araa / 2erei
+to read,present perfect,hiiye,2aret / 2eret
+to read,present perfect,nehna,2araynaa / 2riinaa
+to read,present perfect,entoo,2araytoo / 2riitoo
+to read,present perfect,henne,2aroo / 2eroo
 to swim,present continuous,anaa,besba7
 to swim,present continuous,enta,btesba7
 to swim,present continuous,ente,btesba7ei
@@ -1609,6 +1889,7 @@ to swim,present continuous,hiiye,btesba7
 to swim,present continuous,nehna,mnesba7
 to swim,present continuous,entoo,btesba7oo
 to swim,present continuous,henne,byesba7oo
+to swim,present perfect,infinitive,saba7
 to ask,present continuous,anaa,bes2al
 to ask,present continuous,enta,btes2al
 to ask,present continuous,ente,btes2alei
@@ -1617,6 +1898,7 @@ to ask,present continuous,hiiye,btes2al
 to ask,present continuous,nehna,mnes2al
 to ask,present continuous,entoo,btes2aloo
 to ask,present continuous,henne,byes2aloo
+to ask,present perfect,infinitive,sa2al
 to stay up late / to spend the evening,present continuous,anaa,bes-har
 to stay up late / to spend the evening,present continuous,enta,btes-har
 to stay up late / to spend the evening,present continuous,ente,btes-harei
@@ -1625,6 +1907,7 @@ to stay up late / to spend the evening,present continuous,hiiye,btes-har
 to stay up late / to spend the evening,present continuous,nehna,mnes-har
 to stay up late / to spend the evening,present continuous,entoo,btes-haroo
 to stay up late / to spend the evening,present continuous,henne,byes-haroo
+to stay up late / to spend the evening,present perfect,infinitive,seher
 to visit,present continuous,anaa,bzuur
 to visit,present continuous,enta,betzuur
 to visit,present continuous,ente,betzuurei
@@ -1633,6 +1916,7 @@ to visit,present continuous,hiiye,betzuur
 to visit,present continuous,nehna,menzuur
 to visit,present continuous,entoo,betzuuroo
 to visit,present continuous,henne,bezuuroo
+to visit,present perfect,infinitive,zaar
 to wash,present continuous,anaa,bghassel
 to wash,present continuous,enta,betghassel
 to wash,present continuous,ente,betghasslei
@@ -1641,6 +1925,7 @@ to wash,present continuous,hiiye,betghassel
 to wash,present continuous,nehna,menghassel
 to wash,present continuous,entoo,betghassloo
 to wash,present continuous,henne,beghassloo
+to wash,present perfect,infinitive,ghassal
 to watch / to attend / to be ready,present continuous,anaa,bu7Dar
 to watch / to attend / to be ready,present continuous,enta,btu7Dar
 to watch / to attend / to be ready,present continuous,ente,btu7Darei
@@ -1652,6 +1937,7 @@ to watch / to attend / to be ready,present continuous,henne,byu7Daroo
 to watch / to attend / to be ready,active participle,"male, singular",7aader
 to watch / to attend / to be ready,active participle,"female, singular",7aaDrah
 to watch / to attend / to be ready,active participle,plural,7aaDriin
+to watch / to attend / to be ready,present perfect,infinitive,7uDer
 to be ready,present continuous,anaa,bejhaz
 to be ready,present continuous,enta,btejhaz
 to be ready,present continuous,ente,btejhazei
@@ -1663,6 +1949,7 @@ to be ready,present continuous,henne,byejhazoo
 to be ready,active participle,"male, singular",jeihez
 to be ready,active participle,"female, singular",jeihzeh
 to be ready,active participle,plural,jeihziin
+to be ready,present perfect,infinitive,jehez
 to play,present continuous,anaa,bel3ab
 to play,present continuous,enta,btel3ab
 to play,present continuous,ente,btel3abei
@@ -1671,14 +1958,24 @@ to play,present continuous,hiiye,btel3ab
 to play,present continuous,nehna,mnel3ab
 to play,present continuous,entoo,btel3aboo
 to play,present continuous,henne,byel3aboo
-to reach,present continuous,anaa,bTaal
-to reach,present continuous,enta,betTaal
-to reach,present continuous,ente,betTaalei
-to reach,present continuous,huuwe,beTaal
-to reach,present continuous,hiiye,betTaal
-to reach,present continuous,nehna,menTaal
-to reach,present continuous,entoo,betTaaloo
-to reach,present continuous,henne,beTaaloo
+to play,present perfect,infinitive,le3eb
+to reach / to take time,present continuous,anaa,bTaal
+to reach / to take time,present continuous,enta,betTaal
+to reach / to take time,present continuous,ente,betTaalei
+to reach / to take time,present continuous,huuwe,beTaal
+to reach / to take time,present continuous,hiiye,betTaal
+to reach / to take time,present continuous,nehna,menTaal
+to reach / to take time,present continuous,entoo,betTaaloo
+to reach / to take time,present continuous,henne,beTaaloo
+to reach / to take time,present perfect,infinitive,Taal
+to reach / to take time,present perfect,anaa,Talet
+to reach / to take time,present perfect,enta,Talet
+to reach / to take time,present perfect,ente,Talte
+to reach / to take time,present perfect,huuwe,Taal
+to reach / to take time,present perfect,hiiye,Taalet
+to reach / to take time,present perfect,nehna,Talnaa
+to reach / to take time,present perfect,entoo,Taltoo
+to reach / to take time,present perfect,henne,Taaloo
 to drive,present continuous,anaa,bsuu2
 to drive,present continuous,enta,betsuu2
 to drive,present continuous,ente,betsuu2ei
@@ -1687,6 +1984,7 @@ to drive,present continuous,hiiye,betsuu2
 to drive,present continuous,nehna,mensuu2
 to drive,present continuous,entoo,betsuu2oo
 to drive,present continuous,henne,besuu2oo
+to drive,present perfect,infinitive,sei2
 to answer / to give back / to close the door without closing,present continuous,anaa,bredd
 to answer / to give back / to close the door without closing,present continuous,enta,betredd
 to answer / to give back / to close the door without closing,present continuous,ente,betreddei
@@ -1695,6 +1993,7 @@ to answer / to give back / to close the door without closing,present continuous,
 to answer / to give back / to close the door without closing,present continuous,nehna,menredd
 to answer / to give back / to close the door without closing,present continuous,entoo,betreddoo
 to answer / to give back / to close the door without closing,present continuous,henne,bereddoo
+to answer / to give back / to close the door without closing,present perfect,infinitive,radd
 to call,present continuous,anaa,btalfen
 to call,present continuous,enta,bettalfen
 to call,present continuous,ente,bettalfnei
@@ -1703,6 +2002,7 @@ to call,present continuous,hiiye,bettalfen
 to call,present continuous,nehna,mentalfen
 to call,present continuous,entoo,bettalfnoo
 to call,present continuous,henne,betalfnoo
+to call,present perfect,infinitive,talfan
 to translate,present continuous,anaa,btarjem
 to translate,present continuous,enta,bettarjem
 to translate,present continuous,ente,betterjmei
@@ -1711,6 +2011,7 @@ to translate,present continuous,hiiye,bettarjem
 to translate,present continuous,nehna,mentarjem
 to translate,present continuous,entoo,bettarjmoo
 to translate,present continuous,henne,betarjmoo
+to translate,present perfect,infinitive,tarjam
 to envy,present continuous,anaa,be7sud
 to envy,present continuous,enta,bte7sud
 to envy,present continuous,ente,bte7esdei
@@ -1719,6 +2020,7 @@ to envy,present continuous,hiiye,bte7sud
 to envy,present continuous,nehna,mne7sud
 to envy,present continuous,entoo,bte7esdoo
 to envy,present continuous,henne,bye7esdoo
+to envy,present perfect,infinitive,7asad
 to wish,present continuous,anaa,betmanna
 to wish,present continuous,enta,btetmanna
 to wish,present continuous,ente,btetmannei
@@ -1735,6 +2037,7 @@ to desire,present continuous,hiiye,bteshtehei
 to desire,present continuous,nehna,mneshtehei
 to desire,present continuous,entoo,bteshtehoo
 to desire,present continuous,henne,byeshtehoo
+to desire,present perfect,infinitive,shtaha
 to use,present continuous,anaa,besta3mel
 to use,present continuous,enta,btesta3mel
 to use,present continuous,ente,btesta3mlei
@@ -1743,6 +2046,7 @@ to use,present continuous,hiiye,btesta3mel
 to use,present continuous,nehna,mnesta3mel
 to use,present continuous,entoo,btesta3mloo
 to use,present continuous,henne,byesta3mloo
+to use,present perfect,infinitive,sta3mal
 to put back in its place / to pack,present continuous,anaa,bDobb
 to put back in its place / to pack,present continuous,enta,betDobb
 to put back in its place / to pack,present continuous,ente,betDobbei
@@ -1751,6 +2055,7 @@ to put back in its place / to pack,present continuous,hiiye,betDobb
 to put back in its place / to pack,present continuous,nehna,menDobb
 to put back in its place / to pack,present continuous,entoo,betDobboo
 to put back in its place / to pack,present continuous,henne,beDobboo
+to put back in its place / to pack,present perfect,infinitive,Dabb
 to be afraid,present continuous,anaa,bkhaaf
 to be afraid,present continuous,enta,betkhaaf
 to be afraid,present continuous,ente,betkhaafei
@@ -1767,6 +2072,7 @@ to emigrate,present continuous,hiiye,betheijer
 to emigrate,present continuous,nehna,menheijer
 to emigrate,present continuous,entoo,betheijroo
 to emigrate,present continuous,henne,beheijroo
+to emigrate,present perfect,infinitive,heijar
 to insult,present continuous,anaa,bbahdel
 to insult,present continuous,enta,betbahdel
 to insult,present continuous,ente,betbahdlei
@@ -1775,6 +2081,7 @@ to insult,present continuous,hiiye,betbahdel
 to insult,present continuous,nehna,menbahdel
 to insult,present continuous,entoo,betbahdloo
 to insult,present continuous,henne,bebahdloo
+to insult,present perfect,infinitive,bahdal
 to like / to fall in love,present continuous,anaa,b7ebb
 to like / to fall in love,present continuous,enta,bet7ebb
 to like / to fall in love,present continuous,ente,bet7ebbei
@@ -1783,6 +2090,15 @@ to like / to fall in love,present continuous,hiiye,bet7ebb
 to like / to fall in love,present continuous,nehna,men7ebb
 to like / to fall in love,present continuous,entoo,bet7ebboo
 to like / to fall in love,present continuous,henne,be7ebboo
+to like / to fall in love,present perfect,infinitive,7abb
+to like / to fall in love,present perfect,anaa,7abbet
+to like / to fall in love,present perfect,enta,7abbet
+to like / to fall in love,present perfect,ente,7abbayte
+to like / to fall in love,present perfect,huuwe,7abb
+to like / to fall in love,present perfect,hiiye,7abbet
+to like / to fall in love,present perfect,nehna,7abbnaa
+to like / to fall in love,present perfect,entoo,7abbaytoo
+to like / to fall in love,present perfect,henne,7abboo
 to wash the dishes,present continuous,anaa,bejlei
 to wash the dishes,present continuous,enta,btejlei
 to wash the dishes,present continuous,ente,btejlei
@@ -1791,6 +2107,15 @@ to wash the dishes,present continuous,hiiye,btejlei
 to wash the dishes,present continuous,nehna,mnejlei
 to wash the dishes,present continuous,entoo,btejloo
 to wash the dishes,present continuous,henne,byejloo
+to wash the dishes,present perfect,infinitive,jala / jelei
+to wash the dishes,present perfect,anaa,jaleit / jliit
+to wash the dishes,present perfect,enta,jaleit / jliit
+to wash the dishes,present perfect,ente,jalayte / jliite
+to wash the dishes,present perfect,huuwe,jala / jelei
+to wash the dishes,present perfect,hiiye,jalet / jelet
+to wash the dishes,present perfect,nehna,jalaynaa / jliinaa
+to wash the dishes,present perfect,entoo,jalaytoo / jliitoo
+to wash the dishes,present perfect,henne,jaloo / jeloo
 to train,present continuous,anaa,bdarreb
 to train,present continuous,enta,betdarreb
 to train,present continuous,ente,betdarrbei
@@ -1799,6 +2124,7 @@ to train,present continuous,hiiye,betdarreb
 to train,present continuous,nehna,mendarreb
 to train,present continuous,entoo,betdarrboo
 to train,present continuous,henne,bedarrboo
+to train,present perfect,infinitive,darrab
 to train yourself,present continuous,anaa,betdarrab
 to train yourself,present continuous,enta,btetdarrab
 to train yourself,present continuous,ente,btetdarrabei
@@ -1815,6 +2141,7 @@ to teach,present continuous,hiiye,bet3allem
 to teach,present continuous,nehna,men3allem
 to teach,present continuous,entoo,bet3allmoo
 to teach,present continuous,henne,be3allemoo
+to teach,present perfect,infinitive,3allam
 to help,present continuous,anaa,bsei3ed
 to help,present continuous,enta,betsei3ed
 to help,present continuous,ente,betsei3dei
@@ -1823,6 +2150,7 @@ to help,present continuous,hiiye,betsei3ed
 to help,present continuous,nehna,mensei3ed
 to help,present continuous,entoo,betsei3doo
 to help,present continuous,henne,besei3doo
+to help,present perfect,infinitive,sei3ad
 to receive help / to help each other,present continuous,anaa,betsei3ad
 to receive help / to help each other,present continuous,enta,btetsei3ad
 to receive help / to help each other,present continuous,ente,btetsei3adei
@@ -1835,13 +2163,17 @@ to help me,imperative,enta,sei3ednei
 to help me,imperative,ente,sei3ediinei
 to help me,imperative,entoo,sei3eduunei
 to touch / to hold,present continuous,anaa,bemsuk
+to touch / to hold,present perfect,infinitive,mesek
 to touch (da2ar),present continuous,anaa,bed2ar
+to touch (da2ar),present perfect,infinitive,da2ar
 to touch (lamas),present continuous,anaa,belmus
+to touch (lamas),present perfect,infinitive,lamas
 to dream,present perfect,anaa,7elmet
 to burn,present continuous,anaa,be7ru2
 to burn,active participle,"male, singular",ma7ruu2
 to burn,active participle,"female, singular",ma7ruu2ah
 to burn,active participle,plural,ma7ruu2iin
+to burn,present perfect,infinitive,7ara2
 to tidy,present continuous,anaa,bratteb
 to tidy,present continuous,enta,betratteb
 to tidy,present continuous,ente,betrattbei
@@ -1850,6 +2182,7 @@ to tidy,present continuous,hiiye,betratteb
 to tidy,present continuous,nehna,menratteb
 to tidy,present continuous,entoo,betrattboo
 to tidy,present continuous,henne,berattboo
+to tidy,present perfect,infinitive,rattab
 to be in a hurry,active participle,"male, singular",mesta3jel
 to be in a hurry,active participle,"female, singular",mesta3ejleh
 to be in a hurry,active participle,plural,mesta3ejliin
@@ -1873,9 +2206,12 @@ to describe,present continuous,nehna,mnuuSof
 to describe,present continuous,entoo,btuuSofoo
 to describe,present continuous,henne,byuuSofoo
 to happen / to be,present continuous,anaa,bsiir
+to happen / to be,present perfect,infinitive,Saar
 to run,present continuous,huuwe,byerkuD
+to run,present perfect,infinitive,rakad
 to brush,present continuous,anaa,bfarshei
 to brush,present continuous,enta,befarshei
+to brush,present perfect,infinitive,farsha
 to beat (the couch),present continuous,anaa,bnaffeD
 to beat (the couch),present continuous,enta,betnaffeD
 to beat (the couch),present continuous,ente,betnaffDei
@@ -1884,6 +2220,7 @@ to beat (the couch),present continuous,hiiye,betnaffeD
 to beat (the couch),present continuous,nehna,mennaffeD
 to beat (the couch),present continuous,entoo,betnaffDoo
 to beat (the couch),present continuous,henne,benaffDoo
+to beat (the couch),present perfect,infinitive,naffaD
 to wipe,present continuous,anaa,bmasse7
 to wipe,present continuous,enta,betmasse7
 to wipe,present continuous,ente,betmass7ei
@@ -1892,6 +2229,7 @@ to wipe,present continuous,hiiye,betmasse7
 to wipe,present continuous,nehna,menmasse7
 to wipe,present continuous,entoo,betmass7oo
 to wipe,present continuous,henne,bemass7oo
+to wipe,present perfect,infinitive,massa7
 to sweep,present continuous,anaa,bkannes
 to sweep,present continuous,enta,betkannes
 to sweep,present continuous,ente,betkannsei
@@ -1900,7 +2238,9 @@ to sweep,present continuous,hiiye,betkannes
 to sweep,present continuous,nehna,menkannes
 to sweep,present continuous,entoo,betkannsoo
 to sweep,present continuous,henne,bekannsoo
+to sweep,present perfect,infinitive,kannas
 to carry (7emel),present continuous,anaa,be7mul
+to carry (7emel),present perfect,infinitive,7emel
 to laugh,present continuous,nehna,mnuD7ak
 good night,addressee,enta,tusba7 3ala kheir
 good night,addressee,ente,tusba7ei 3ala kheir
@@ -2259,7 +2599,17 @@ grilled,gender & number,plural,meshwiiyiin
 fried,gender & number,"male, singular",me3lei
 fried,gender & number,"female, singular",me3liiyeh
 to turn,present continuous,anaa,bubrum 3ala
+to turn,present perfect,infinitive,baram 3ala
 to search,present continuous,anaa,bubrum
+to search,present perfect,infinitive,baram
+to search,present perfect,anaa,baramet
+to search,present perfect,enta,baramet
+to search,present perfect,ente,baramte
+to search,present perfect,huuwe,baram
+to search,present perfect,hiiye,baramet
+to search,present perfect,nehna,baramnaa
+to search,present perfect,entoo,baramtoo
+to search,present perfect,henne,baramoo
 to wonder,present continuous,anaa,betsei2al
 to offer / to apply / to move forward,present continuous,anaa,b2addim
 to offer / to apply / to move forward,present continuous,enta,bet2addim
@@ -2269,3 +2619,85 @@ to offer / to apply / to move forward,present continuous,hiiye,bet2addim
 to offer / to apply / to move forward,present continuous,nehna,men2addim
 to offer / to apply / to move forward,present continuous,entoo,bet2addmoo
 to offer / to apply / to move forward,present continuous,henne,be2addmoo
+to offer / to apply / to move forward,present perfect,infinitive,2addam
+to organize,present perfect,infinitive,naZZam
+to organize,present continuous,anaa,bnaZZem
+to renew,present perfect,infinitive,jaddad
+to renew,present continuous,anaa,bjadded
+to renew,present continuous,enta,betjadded
+to renew,present continuous,ente,betjaddedei
+to renew,present continuous,huuwe,bejadded
+to renew,present continuous,hiiye,betjadded
+to renew,present continuous,nehna,menjadded
+to renew,present continuous,entoo,betjaddedoo
+to renew,present continuous,henne,bejaddedoo
+to be happy,present perfect,infinitive,nbasat
+to be happy,present continuous,anaa,bunbuset
+to mind / to make a difference,present perfect,infinitive,fara2
+to mind / to make a difference,present continuous,hiiye,btefru2
+to want (uncommon),present perfect,infinitive,raad
+to want (uncommon),present continuous,enta,betriid
+nice,gender & number,"male, singular",laTiif
+nice,gender & number,"female, singular",laTiifeh
+nice,gender & number,plural,luTafaa
+comfortable,gender & number,"male, singular",murii7
+comfortable,gender & number,"female, singular",murii7ah
+comfortable,gender & number,plural,murii7iin
+"past / last (week, year …)",gender & number,"male, singular",l-maaDei
+"past / last (week, year …)",gender & number,"female, singular",l-maaDyeh
+"past / last (week, year …)",gender & number,plural,l-maaDyiin
+cheers (when toasting),addressee,enta,keisak
+cheers (when toasting),addressee,ente,keisek
+cheers (when toasting),addressee,entoo,keiskon
+hill,number,singular,talleh
+hill,number,plural,tleil
+forest,number,singular,ghaabeh
+forest,number,plural,ghaabeit
+bank,number,singular,bank
+bank,number,plural,bnuukeh
+road,number,singular,Tarii2
+road,number,plural,Turaat
+to need,present continuous,anaa,leizemnei
+to need,present continuous,enta,leizemak
+to need,present continuous,ente,leizemek
+to need,present continuous,huuwe,leizemoo
+to need,present continuous,hiiye,leizemaa
+to need,present continuous,nehna,leizemnaa
+to need,present continuous,entoo,leizemkon
+to need,present continuous,henne,leizemon
+to need,present perfect,infinitive,kein leizem
+to need,present perfect,anaa,kein leizemnei
+to need,present perfect,enta,kein leizemak
+to need,present perfect,ente,kein leizemek
+to need,present perfect,huuwe,kein leizemoo
+to need,present perfect,hiiye,kein leizemaa
+to need,present perfect,nehna,kein leizemnaa
+to need,present perfect,entoo,kein leizemkon
+to need,present perfect,henne,kein leizemon
+to invite,present perfect,infinitive,3azam
+to invite,present perfect,anaa,3azamet
+to invite,present perfect,enta,3azamet
+to invite,present perfect,ente,3azamte
+to invite,present perfect,huuwe,3azam
+to invite,present perfect,hiiye,3azamet
+to invite,present perfect,nehna,3azamnaa
+to invite,present perfect,entoo,3azamtoo
+to invite,present perfect,henne,3azamoo
+to miss,present perfect,infinitive,shtei2
+to miss,present perfect,anaa,shta2et
+to miss,present perfect,enta,shta2et
+to miss,present perfect,ente,shta2te
+to miss,present perfect,huuwe,shtei2
+to miss,present perfect,hiiye,shtei2et
+to miss,present perfect,nehna,shta2naa
+to miss,present perfect,entoo,shta2too
+to miss,present perfect,henne,shtei2oo
+to benefit,present perfect,infinitive,stafeid
+to benefit,present perfect,anaa,stafadet
+to benefit,present perfect,enta,stafadet
+to benefit,present perfect,ente,stafadte
+to benefit,present perfect,huuwe,stafeid
+to benefit,present perfect,hiiye,stafeidet
+to benefit,present perfect,nehna,stafadnaa
+to benefit,present perfect,entoo,stafadtoo
+to benefit,present perfect,henne,stafeidoo

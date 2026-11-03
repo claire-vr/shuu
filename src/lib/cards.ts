@@ -256,6 +256,11 @@ export function verbCards(verb: Verb, tenses: string[]): PracticeCard[] {
     .map((form) => {
       const label = formLabel(form);
       const tense = tenseLabels[form.tense] ?? form.tense;
+      // Each tense can have its own base form (past: raa7, present: ruu7).
+      const base =
+        verb.forms.find(
+          (other) => other.tense === form.tense && other.person === 'infinitive'
+        )?.lebanese ?? verb.infinitive;
       return {
         id: `verb:${verb.id}:${form.tense}:${form.person}`,
         prompt: verb.english,
@@ -265,7 +270,7 @@ export function verbCards(verb: Verb, tenses: string[]): PracticeCard[] {
             ? `${tense} · ${label.main} (${label.hint})`
             : `${tense} · ${label.main}`,
         answer: form.lebanese,
-        answerHint: verb.infinitive ? `(${verb.infinitive})` : undefined
+        answerHint: base ? `(${base})` : undefined
       };
     });
 }
