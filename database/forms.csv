@@ -1034,8 +1034,12 @@ to open,present continuous,entoo,btefta7oo
 to open,present continuous,henne,byefta7oo
 to open,present perfect,infinitive,fata7
 to fry,active participle,"male, singular",2alei
+to fry,present perfect,infinitive,2ala
+to fry,present continuous,anaa,b2allei
 to grill,present continuous,enta,bteshwei
+to grill,present continuous,anaa,bshwei
 to grill,active participle,"male, singular",shawei
+to grill,present perfect,infinitive,shawa
 to speak / to talk,present continuous,anaa,be7kei
 to speak / to talk,active participle,"male, singular",7akei
 to speak / to talk,active participle,"female, singular",7eikyeh
@@ -1685,6 +1689,7 @@ to sit,active participle,plural,2aa3diin
 to sit,present perfect,infinitive,2a3ad
 to stand up,present continuous,anaa,buu2af
 to change,present continuous,ente,betshayyrei
+to change,present perfect,infinitive,ghayyar
 to bring / to get,present continuous,anaa,bjiib
 to bring / to get,present continuous,enta,betjiib
 to bring / to get,present continuous,ente,betjiibei
@@ -2176,6 +2181,8 @@ to touch (da2ar),present perfect,infinitive,da2ar
 to touch (lamas),present continuous,anaa,belmus
 to touch (lamas),present perfect,infinitive,lamas
 to dream,present perfect,anaa,7elmet
+to dream,present perfect,infinitive,7elem
+to dream,present continuous,anaa,ba7lam
 to burn,present continuous,anaa,be7ru2
 to burn,active participle,"male, singular",ma7ruu2
 to burn,active participle,"female, singular",ma7ruu2ah
@@ -2193,6 +2200,7 @@ to tidy,present perfect,infinitive,rattab
 to be in a hurry,active participle,"male, singular",mesta3jel
 to be in a hurry,active participle,"female, singular",mesta3ejleh
 to be in a hurry,active participle,plural,mesta3ejliin
+to be in a hurry,present continuous,anaa,besta3jel
 to imagine,present continuous,anaa,betkhayyal
 to imagine,present continuous,enta,btetkhayyal
 to imagine,present continuous,ente,btetkhayyalei
@@ -2249,6 +2257,7 @@ to sweep,present perfect,infinitive,kannas
 to carry (7emel),present continuous,anaa,be7mul
 to carry (7emel),present perfect,infinitive,7emel
 to laugh,present continuous,nehna,mnuD7ak
+to laugh,present continuous,anaa,beD7ak
 to laugh,present perfect,infinitive,Du7ek
 good night,addressee,enta,tusba7 3ala kheir
 good night,addressee,ente,tusba7ei 3ala kheir
@@ -2683,6 +2692,7 @@ to invite,present perfect,hiiye,3azamet
 to invite,present perfect,nehna,3azamnaa
 to invite,present perfect,entoo,3azamtoo
 to invite,present perfect,henne,3azamoo
+to invite,present continuous,anaa,b3azem
 to miss,present perfect,infinitive,shtei2
 to miss,present perfect,anaa,shta2et
 to miss,present perfect,enta,shta2et
@@ -2692,6 +2702,7 @@ to miss,present perfect,hiiye,shtei2et
 to miss,present perfect,nehna,shta2naa
 to miss,present perfect,entoo,shta2too
 to miss,present perfect,henne,shtei2oo
+to miss,present continuous,anaa,bshte2
 to benefit,present perfect,infinitive,stafeid
 to benefit,present perfect,anaa,stafadet
 to benefit,present perfect,enta,stafadet
@@ -2701,6 +2712,7 @@ to benefit,present perfect,hiiye,stafeidet
 to benefit,present perfect,nehna,stafadnaa
 to benefit,present perfect,entoo,stafadtoo
 to benefit,present perfect,henne,stafeidoo
+to benefit,present continuous,anaa,bestafid
 alone,person,anaa,lawa7dei / la7aalei
 alone,person,huuwe,lawa7doo / la7aaloo
 alone,person,hiiye,la7aalaa
@@ -2764,3 +2776,24 @@ because of you,addressee,enta,besababak
 because of you,addressee,ente,besababek
 what about … / what do you think of …,addressee,enta,shuu ra2yak
 what about … / what do you think of …,addressee,ente,shuu ra2yek
+to close,present perfect,infinitive,sakkar
+to stop,present perfect,infinitive,wa22af
+to prepare,present perfect,infinitive,jahhaz
+to continue,present perfect,infinitive,kammal
+to hurt,present perfect,infinitive,wajja3
+to die,present perfect,infinitive,meit
+to die,present continuous,anaa,bmot
+to win,present perfect,infinitive,rebe7
+to win,present continuous,anaa,berba7
+to vacuum,present perfect,infinitive,thawver
+to vacuum,present continuous,anaa,bhowver
+to throw,present perfect,infinitive,kabb
+to throw,present continuous,anaa,bkebb
+to throw repeatedly,present perfect,infinitive,kabkab
+to throw repeatedly,present continuous,anaa,bkabkeb
+to drag,present perfect,infinitive,jarr
+to drag,present continuous,anaa,bjorr
+to drag repeatedly,present perfect,infinitive,jarjar
+to drag repeatedly,present continuous,anaa,bjarjer
+to love repeatedly / to keep loving,present perfect,infinitive,7ab7ab
+to love repeatedly / to keep loving,present continuous,anaa,b7ab7eb
