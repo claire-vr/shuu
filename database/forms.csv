@@ -900,7 +900,7 @@ to do / to make,imperative,entoo,3meloo
 to do / to make,active participle,"male, singular",3eimel
 to do / to make,active participle,"female, singular",3eimleh
 to do / to make,active participle,plural,3eimliin
-to do / to make,present perfect,infinitive,3emel
+to do / to make,present perfect,infinitive,3amel
 to do / to make,present perfect,anaa,3melet
 to do / to make,present perfect,enta,3melet
 to do / to make,present perfect,ente,3melte
@@ -908,7 +908,7 @@ to do / to make,present perfect,huuwe,3amel
 to do / to make,present perfect,hiiye,3amlet
 to do / to make,present perfect,nehna,3melnaa
 to do / to make,present perfect,entoo,3meltoo
-to do / to make,present perfect,henne,3emloo
+to do / to make,present perfect,henne,3amloo
 to do / to make / to use,present continuous,anaa,bseiwei
 to do / to make / to use,present continuous,enta,betseiwei
 to do / to make / to use,present continuous,ente,betseiwei
@@ -1756,7 +1756,7 @@ to choose,present perfect,huuwe,khtaar
 to choose,present perfect,hiiye,khtaaret
 to choose,present perfect,nehna,khtarnaa
 to choose,present perfect,entoo,khtartoo
-to choose,present perfect,henne,khtaroo
+to choose,present perfect,henne,khtaaroo
 to have breakfast,present continuous,anaa,betrawwa2
 to have breakfast,present continuous,enta,btetrawwa2
 to have breakfast,present continuous,ente,btetrawwa2ei
@@ -2657,14 +2657,6 @@ bank,number,singular,bank
 bank,number,plural,bnuukeh
 road,number,singular,Tarii2
 road,number,plural,Turaat
-to need,present continuous,anaa,leizemnei
-to need,present continuous,enta,leizemak
-to need,present continuous,ente,leizemek
-to need,present continuous,huuwe,leizemoo
-to need,present continuous,hiiye,leizemaa
-to need,present continuous,nehna,leizemnaa
-to need,present continuous,entoo,leizemkon
-to need,present continuous,henne,leizemon
 to need,present perfect,infinitive,kein leizem
 to need,present perfect,anaa,kein leizemnei
 to need,present perfect,enta,kein leizemak
