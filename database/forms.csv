@@ -1033,9 +1033,16 @@ to open,present continuous,nehna,mnefta7
 to open,present continuous,entoo,btefta7oo
 to open,present continuous,henne,byefta7oo
 to open,present perfect,infinitive,fata7
+to fry,present continuous,anaa,ba2lei
+to fry,present continuous,enta,bte2lei
+to fry,present continuous,ente,bte2lei
+to fry,present continuous,huuwe,bye2lei
+to fry,present continuous,hiiye,bte2lei
+to fry,present continuous,nehna,mne2lei
+to fry,present continuous,entoo,bte2loo
+to fry,present continuous,henne,bye2loo
 to fry,active participle,"male, singular",2alei
-to fry,present perfect,infinitive,2alla
-to fry,present continuous,anaa,b2allei
+to fry,present perfect,infinitive,2ala
 to grill,present continuous,anaa,beshwei
 to grill,present continuous,enta,bteshwei
 to grill,present continuous,ente,bteshwei
@@ -2187,6 +2194,13 @@ to touch (da2ar),present perfect,infinitive,da2ar
 to touch (lamas),present continuous,anaa,belmus
 to touch (lamas),present perfect,infinitive,lamas
 to dream,present continuous,anaa,be7lam
+to dream,present continuous,enta,bte7lam
+to dream,present continuous,ente,bte7lamei
+to dream,present continuous,huuwe,bye7lam
+to dream,present continuous,hiiye,bte7lam
+to dream,present continuous,nehna,mne7lam
+to dream,present continuous,entoo,bte7lamoo
+to dream,present continuous,henne,bye7lamoo
 to dream,present perfect,anaa,7elmet
 to dream,present perfect,infinitive,7elem
 to burn,present continuous,anaa,be7ru2
@@ -2203,10 +2217,17 @@ to tidy,present continuous,nehna,menratteb
 to tidy,present continuous,entoo,betrattboo
 to tidy,present continuous,henne,berattboo
 to tidy,present perfect,infinitive,rattab
+to be in a hurry,present continuous,anaa,besta3jel
+to be in a hurry,present continuous,enta,btesta3jel
+to be in a hurry,present continuous,ente,btesta3jlei
+to be in a hurry,present continuous,huuwe,byesta3jel
+to be in a hurry,present continuous,hiiye,btesta3jel
+to be in a hurry,present continuous,nehna,mnesta3jel
+to be in a hurry,present continuous,entoo,btesta3jloo
+to be in a hurry,present continuous,henne,byesta3jloo
 to be in a hurry,active participle,"male, singular",mesta3jel
 to be in a hurry,active participle,"female, singular",mesta3ejleh
 to be in a hurry,active participle,plural,mesta3ejliin
-to be in a hurry,present continuous,anaa,besta3jel
 to imagine,present continuous,anaa,betkhayyal
 to imagine,present continuous,enta,btetkhayyal
 to imagine,present continuous,ente,btetkhayyalei
@@ -2262,8 +2283,14 @@ to sweep,present continuous,henne,bekannsoo
 to sweep,present perfect,infinitive,kannas
 to carry (7emel),present continuous,anaa,be7mul
 to carry (7emel),present perfect,infinitive,7emel
-to laugh,present continuous,nehna,mnuD7ak
 to laugh,present continuous,anaa,beD7ak
+to laugh,present continuous,enta,bteD7ak
+to laugh,present continuous,ente,bteD7akei
+to laugh,present continuous,huuwe,byeD7ak
+to laugh,present continuous,hiiye,bteD7ak
+to laugh,present continuous,nehna,mneD7ak
+to laugh,present continuous,entoo,bteD7akoo
+to laugh,present continuous,henne,byeD7akoo
 to laugh,present perfect,infinitive,Du7ek
 good night,addressee,enta,tusba7 3ala kheir
 good night,addressee,ente,tusba7ei 3ala kheir
@@ -2723,6 +2750,14 @@ to miss,present perfect,hiiye,shtei2et
 to miss,present perfect,nehna,shta2naa
 to miss,present perfect,entoo,shta2too
 to miss,present perfect,henne,shtei2oo
+to benefit,present continuous,anaa,bestafeid
+to benefit,present continuous,enta,btestafeid
+to benefit,present continuous,ente,btestafeidei
+to benefit,present continuous,huuwe,byestafeid
+to benefit,present continuous,hiiye,btestafeid
+to benefit,present continuous,nehna,mnestafeid
+to benefit,present continuous,entoo,btestafeidoo
+to benefit,present continuous,henne,byestafeidoo
 to benefit,present perfect,infinitive,stafeid
 to benefit,present perfect,anaa,stafadet
 to benefit,present perfect,enta,stafadet
@@ -2732,7 +2767,6 @@ to benefit,present perfect,hiiye,stafeidet
 to benefit,present perfect,nehna,stafadnaa
 to benefit,present perfect,entoo,stafadtoo
 to benefit,present perfect,henne,stafeidoo
-to benefit,present continuous,anaa,bestafid
 alone,person,anaa,lawa7dei / la7aalei
 alone,person,huuwe,lawa7doo / la7aaloo
 alone,person,hiiye,la7aalaa
@@ -2798,10 +2832,24 @@ to stop,present perfect,infinitive,wa22af
 to prepare,present perfect,infinitive,jahhaz
 to continue,present perfect,infinitive,kammal
 to hurt,present perfect,infinitive,wajja3
+to die,present continuous,anaa,bmuut
+to die,present continuous,enta,betmuut
+to die,present continuous,ente,betmuutei
+to die,present continuous,huuwe,bemuut
+to die,present continuous,hiiye,betmuut
+to die,present continuous,nehna,menmuut
+to die,present continuous,entoo,betmuutoo
+to die,present continuous,henne,bemuutoo
 to die,present perfect,infinitive,meit
-to die,present continuous,anaa,bmot
-to win,present perfect,infinitive,rebe7
 to win,present continuous,anaa,berba7
+to win,present continuous,enta,bterba7
+to win,present continuous,ente,bterba7ei
+to win,present continuous,huuwe,byerba7
+to win,present continuous,hiiye,bterba7
+to win,present continuous,nehna,mnerba7
+to win,present continuous,entoo,bterba7oo
+to win,present continuous,henne,byerba7oo
+to win,present perfect,infinitive,rebe7
 to vacuum,present perfect,infinitive,howvar
 to vacuum,present continuous,anaa,bhowver
 to throw,present perfect,infinitive,kabb
