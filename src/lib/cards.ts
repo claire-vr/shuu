@@ -144,7 +144,7 @@ function formCard(item: Item, form: ItemForm): PracticeCard {
   };
 }
 
-/** The say-to form asked this time: `person` when the word has it, otherwise a random one. */
+/** The form asked this time: `person` when the word has it, otherwise a random one. */
 function pickSayTo(forms: ItemForm[], person?: string) {
   return (
     forms.find((form) => form.person === person) ??
@@ -153,11 +153,11 @@ function pickSayTo(forms: ItemForm[], person?: string) {
 }
 
 /**
- * The cards for one word: the word itself, plus one card per possessive or
- * plural form. Phrases with addressee, speaker or person forms (to a man /
- * a woman, man to a woman, anaa / enta …) get a single card for a randomly
- * chosen person (or `person`, when given); the others show under Linked
- * items. Words in forms-only topics are asked only per form.
+ * The cards for one word: the word itself, plus one card per plural form.
+ * Possessives (my door, your door …) and addressee, speaker or person forms
+ * (to a man / a woman, anaa / enta …) get a single card for a randomly chosen
+ * person (or `person`, when given); the others show under Linked items.
+ * Words in forms-only topics are asked only through their forms.
  */
 function cardsForItem(item: Item, person?: string): PracticeCard[] {
   if (!item.lebanese) return [];
@@ -173,14 +173,27 @@ function cardsForItem(item: Item, person?: string): PracticeCard[] {
     practice.length > 0 &&
     (FORMS_ONLY_TOPICS.includes(item.topicId) ||
       practice.some((form) => SAY_TO_FORMS.includes(form.form)));
-  const sayTo = practice.filter((form) => SAY_TO_FORMS.includes(form.form));
-  const others = practice.filter((form) => !SAY_TO_FORMS.includes(form.form));
+  // Forms that differ only by person are asked as one card for a random
+  // person: all say-to forms together, and each kind of possessive
+  // (my door … / our two doors …) on its own. Plurals keep a card each.
+  const perPerson = new Map<string, ItemForm[]>();
+  const others: ItemForm[] = [];
+  for (const form of practice) {
+    const key = SAY_TO_FORMS.includes(form.form)
+      ? 'say'
+      : form.form.startsWith('possessive')
+        ? form.form
+        : undefined;
+    if (key) perPerson.set(key, [...(perPerson.get(key) ?? []), form]);
+    else others.push(form);
+  }
   return [
     ...(formsOnly ? [] : [vocabularyCard(item)]),
-    // One card per phrase, whichever person is asked, so progress is kept per phrase.
-    ...(sayTo.length > 0
-      ? [{ ...formCard(item, pickSayTo(sayTo, person)), id: `say:${item.id}` }]
-      : []),
+    // One id per group, whichever person is asked, so progress is kept per word.
+    ...[...perPerson.entries()].map(([key, forms]) => ({
+      ...formCard(item, pickSayTo(forms, person)),
+      id: key === 'say' ? `say:${item.id}` : `persons:${item.id}:${key}`
+    })),
     ...others.map((form) => formCard(item, form))
   ];
 }
