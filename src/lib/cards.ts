@@ -30,8 +30,10 @@ function linkedItems(item: Item): PracticeCard['linked'] {
   const similar = similarTo(item);
   if (forms.length === 0 && related.length === 0 && similar.length === 0)
     return undefined;
+  // When a form is the same as the word (to a man = the base), show it once.
+  const baseIsForm = forms.some((form) => form.lebanese === item.lebanese);
   return [
-    { label: item.english, lebanese: item.lebanese },
+    ...(baseIsForm ? [] : [{ label: item.english, lebanese: item.lebanese }]),
     ...forms.map((form) => ({
       label: linkedLabel(item, form),
       lebanese: form.lebanese
@@ -142,13 +144,22 @@ function formCard(item: Item, form: ItemForm): PracticeCard {
   };
 }
 
+/** The say-to form asked this time: `person` when the word has it, otherwise a random one. */
+function pickSayTo(forms: ItemForm[], person?: string) {
+  return (
+    forms.find((form) => form.person === person) ??
+    forms[Math.floor(Math.random() * forms.length)]
+  );
+}
+
 /**
- * The cards for one word: the word itself, plus one card per possessive,
- * addressee, speaker or person form. Phrases with such forms (to a man / a
- * woman, man to a woman, anaa / enta …) and words in forms-only topics are
- * asked only per form.
+ * The cards for one word: the word itself, plus one card per possessive or
+ * plural form. Phrases with addressee, speaker or person forms (to a man /
+ * a woman, man to a woman, anaa / enta …) get a single card for a randomly
+ * chosen person (or `person`, when given); the others show under Linked
+ * items. Words in forms-only topics are asked only per form.
  */
-function cardsForItem(item: Item): PracticeCard[] {
+function cardsForItem(item: Item, person?: string): PracticeCard[] {
   if (!item.lebanese) return [];
   // In Possessive pronouns only the possessives are asked; a plural there
   // (door → bweib) shows under Linked items instead.
@@ -162,10 +173,23 @@ function cardsForItem(item: Item): PracticeCard[] {
     practice.length > 0 &&
     (FORMS_ONLY_TOPICS.includes(item.topicId) ||
       practice.some((form) => SAY_TO_FORMS.includes(form.form)));
+  const sayTo = practice.filter((form) => SAY_TO_FORMS.includes(form.form));
+  const others = practice.filter((form) => !SAY_TO_FORMS.includes(form.form));
   return [
     ...(formsOnly ? [] : [vocabularyCard(item)]),
-    ...practice.map((form) => formCard(item, form))
+    // One card per phrase, whichever person is asked, so progress is kept per phrase.
+    ...(sayTo.length > 0
+      ? [{ ...formCard(item, pickSayTo(sayTo, person)), id: `say:${item.id}` }]
+      : []),
+    ...others.map((form) => formCard(item, form))
   ];
+}
+
+/** The people a phrase can be said to or by (enta, ente, man to a woman …). */
+function sayToPeople(item: Item) {
+  return item.forms
+    .filter((form) => SAY_TO_FORMS.includes(form.form))
+    .map((form) => form.person);
 }
 
 /** The first phrase of a call-and-response chain ("peace be upon you"). */
@@ -183,18 +207,11 @@ function rootOf(item: Item): Item {
   return current;
 }
 
-/** Which person an addressee card is for ("form:…:addressee:ente" → ente). */
-function addresseeOf(card: PracticeCard) {
-  const match = card.id.match(/:addressee:(\w+)$/);
-  return match?.[1];
-}
-
 /**
  * All Review cards for a set of words. A phrase and its replies (the
  * `follows` column) form a group: they are always asked together, the reply
- * right after the phrase, showing what it answers ("↩ as salamo 3alaykom").
- * When both have addressee forms, they alternate per person: to a man, the
- * reply to a man, to a woman, …
+ * right after the phrase, showing what it answers ("↩ as salamo 3alaykom"),
+ * both for the same randomly chosen person.
  */
 export function reviewCards(words: Item[]): PracticeCard[] {
   const groups = new Map<string, Item[]>();
@@ -204,16 +221,22 @@ export function reviewCards(words: Item[]): PracticeCard[] {
   }
   return [...groups.entries()].flatMap(([rootId, members]) => {
     if (members.length === 1) return cardsForItem(members[0]);
-    const perItem = members.map((item) => {
+    // The phrase and its reply are asked for the same person.
+    const root = members.find((item) => item.id === rootId) ?? members[0];
+    const people = sayToPeople(root).length
+      ? sayToPeople(root)
+      : members.flatMap(sayToPeople);
+    const person = people[Math.floor(Math.random() * people.length)];
+    return members.flatMap((item) => {
       const parent = parentOf(item);
-      const parentCards = parent ? cardsForItem(parent) : [];
-      return cardsForItem(item).map((card) => {
+      return cardsForItem(item, person).map((card) => {
         if (!parent) return { ...card, group: `pair:${rootId}` };
-        // Show what this reply answers: the matching form, or the base phrase.
-        const person = addresseeOf(card);
+        // Show what this reply answers: the same person's form, or the base phrase.
         const answered =
-          parentCards.find((c) => person && addresseeOf(c) === person)
-            ?.answer ?? parent.lebanese;
+          parent.forms.find(
+            (form) =>
+              SAY_TO_FORMS.includes(form.form) && form.person === person
+          )?.lebanese ?? parent.lebanese;
         return {
           ...card,
           group: `pair:${rootId}`,
@@ -223,17 +246,6 @@ export function reviewCards(words: Item[]): PracticeCard[] {
         };
       });
     });
-    // Interleave per person when every member is asked per addressee form.
-    const people = ['enta', 'ente', 'entoo'];
-    const allAddressee = perItem.every(
-      (cards) => cards.length > 0 && cards.every((card) => addresseeOf(card))
-    );
-    if (!allAddressee) return perItem.flat();
-    return people.flatMap((person) =>
-      perItem.flatMap((cards) =>
-        cards.filter((card) => addresseeOf(card) === person)
-      )
-    );
   });
 }
 
