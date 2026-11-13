@@ -23,6 +23,8 @@ export type Item = {
   related: string;
   /** Key shared by words that sound alike but aren't related (jem3ah, jeim3ah, jeime3). */
   similar: string;
+  /** False when the `review` column says "no": too easy, left out of Review. */
+  review: boolean;
   forms: ItemForm[];
 };
 

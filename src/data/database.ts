@@ -100,6 +100,7 @@ export const items: Item[] = vocabularyRows
       follows: row.follows ?? '',
       related: row.related ?? '',
       similar: row.similar ?? '',
+      review: (row.review ?? '').trim().toLowerCase() !== 'no',
       forms: formsByItem.get(row.english) ?? []
     };
   });

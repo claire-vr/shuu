@@ -160,7 +160,7 @@ function pickSayTo(forms: ItemForm[], person?: string) {
  * Words in forms-only topics are asked only through their forms.
  */
 function cardsForItem(item: Item, person?: string): PracticeCard[] {
-  if (!item.lebanese) return [];
+  if (!item.lebanese || !item.review) return [];
   // In Possessive pronouns only the possessives are asked; a plural there
   // (door → bweib) shows under Linked items instead.
   const practice = item.forms.filter(
