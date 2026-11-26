@@ -17,7 +17,8 @@ type Settings = {
   mode: 'type' | 'reveal';
 };
 
-const SETTINGS_KEY = 'cedrus-drill-settings';
+const SETTINGS_KEY = 'shuu-drill-settings';
+const LEGACY_SETTINGS_KEY = 'cedrus-drill-settings';
 const DEFAULTS: Settings = {
   tenses: ['present continuous'],
   scope: 'full',
@@ -26,7 +27,11 @@ const DEFAULTS: Settings = {
 
 function loadSettings(): Settings {
   try {
-    const saved = JSON.parse(localStorage.getItem(SETTINGS_KEY) ?? '{}');
+    const saved = JSON.parse(
+      localStorage.getItem(SETTINGS_KEY) ??
+        localStorage.getItem(LEGACY_SETTINGS_KEY) ??
+        '{}'
+    );
     return { ...DEFAULTS, ...saved };
   } catch {
     return DEFAULTS;

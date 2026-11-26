@@ -1,6 +1,6 @@
 # Shuu database
 
-Four CSV files hold all of the app's content. Edit them through `Cedrus database.numbers` (one sheet per file), then File → Export To → CSV and copy the files back here. The first row of each file is the header; column order doesn't matter, but the names do.
+Four CSV files hold all of the app's content. Edit them through `Shuu database.numbers` (one sheet per file), then File → Export To → CSV and copy the files back here. The first row of each file is the header; column order doesn't matter, but the names do.
 
 ## vocabulary.csv
 

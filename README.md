@@ -1,7 +1,5 @@
 # Shuu
 
-(Formerly called Cedrus; internal names like the database file and storage keys keep that name.)
-
 Shuu is a scalable React application for learning Lebanese Arabic written only in phonetic Latin script. The first version establishes the app shell, routing, styling system, and installable PWA configuration without adding learning content or fake data.
 
 ## Tech Stack
@@ -60,7 +58,7 @@ All learning content lives in four CSV files in `database/`. The app reads them 
 
 To add or change words:
 
-1. Open `database/Cedrus database.numbers` and edit it. Each sheet is one CSV.
+1. Open `database/Shuu database.numbers` and edit it. Each sheet is one CSV.
 2. Choose File → Export To → CSV… and export.
 3. Copy the exported CSV files into `database/`, replacing the old ones. Names like `vocabulary-Table 1.csv` are fine, but keep only one file per sheet.
 4. `npm run dev` shows the change; commit and push to update the live site.
@@ -69,7 +67,7 @@ To add or change words:
 
 ```text
 database/       The content: vocabulary.csv, forms.csv, rules.csv, examples.csv
-                (+ Cedrus database.numbers for editing, archive/ for old versions)
+                (+ Shuu database.numbers for editing, archive/ for old versions)
 src/
   app/          Application shell and router setup
   components/   Reusable UI and layout components

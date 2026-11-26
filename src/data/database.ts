@@ -3,7 +3,7 @@ import type { Example, Item, Rule, Topic } from '@/types/types';
 
 /*
  * All content comes from the CSV files in /database (exported from
- * "Cedrus database.numbers"). Vite bundles them at build time, so there is
+ * "Shuu database.numbers"). Vite bundles them at build time, so there is
  * no import step: edit, export, and the app picks the change up.
  *
  * Files are matched by name prefix, so both "vocabulary.csv" and the

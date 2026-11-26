@@ -18,7 +18,9 @@ export type CardProgress = {
 
 export type Progress = Record<string, CardProgress>;
 
-const STORAGE_KEY = 'cedrus-progress-v1';
+const STORAGE_KEY = 'shuu-progress-v1';
+/** Where progress was saved while the app was called Cedrus. */
+const LEGACY_KEY = 'cedrus-progress-v1';
 const DAY = 24 * 60 * 60 * 1000;
 
 /** Days until a card is due again, by box (index = box). */
@@ -32,7 +34,8 @@ let cache: Progress | null = null;
 export function loadProgress(): Progress {
   if (cache) return cache;
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const raw =
+      localStorage.getItem(STORAGE_KEY) ?? localStorage.getItem(LEGACY_KEY);
     cache = raw ? (JSON.parse(raw) as Progress) : {};
   } catch {
     cache = {};
@@ -157,4 +160,31 @@ export function shuffle<T>(list: T[]): T[] {
 /** Forget all progress (used by Settings). */
 export function resetProgress() {
   save({});
+}
+
+/** All progress as JSON text, to move it to another device or web address. */
+export function exportProgress() {
+  return JSON.stringify(loadProgress());
+}
+
+/**
+ * Adds progress from an export. For a card practised in both places, the
+ * most recently practised version wins. Returns how many cards it brought in.
+ */
+export function importProgress(json: string) {
+  const incoming = JSON.parse(json) as Progress;
+  if (!incoming || typeof incoming !== 'object' || Array.isArray(incoming))
+    throw new Error('Not a progress file');
+  const progress = { ...loadProgress() };
+  let count = 0;
+  for (const [id, card] of Object.entries(incoming)) {
+    if (typeof card?.box !== 'number' || typeof card?.last !== 'number')
+      continue;
+    if (!progress[id] || progress[id].last < card.last) {
+      progress[id] = card;
+      count++;
+    }
+  }
+  save(progress);
+  return count;
 }

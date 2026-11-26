@@ -1,7 +1,7 @@
 /*
  * Shuu service worker: makes the app work offline.
  *
- * This is a template. At build time the `cedrusServiceWorker` plugin in
+ * This is a template. At build time the `shuuServiceWorker` plugin in
  * vite.config.ts fills in the list of files to save and a version number,
  * and writes the result to dist/service-worker.js. Every deploy therefore
  * has a new version: the phone downloads it in the background, and the next
@@ -10,7 +10,7 @@
 
 const VERSION = '__VERSION__';
 const PRECACHE = __PRECACHE__;
-const CACHE = `cedrus-${VERSION}`;
+const CACHE = `shuu-${VERSION}`;
 
 // Save the whole app (page, scripts, styles, icons) when installed.
 self.addEventListener('install', (event) => {
@@ -30,7 +30,11 @@ self.addEventListener('activate', (event) => {
       .then((keys) =>
         Promise.all(
           keys
-            .filter((key) => key.startsWith('cedrus-') && key !== CACHE)
+            .filter(
+              (key) =>
+                (key.startsWith('shuu-') || key.startsWith('cedrus-')) &&
+                key !== CACHE
+            )
             .map((key) => caches.delete(key))
         )
       )

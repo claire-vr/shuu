@@ -9,9 +9,9 @@ import react from '@vitejs/plugin-react';
  * list of files to save for offline use and a version number that changes
  * whenever any of those files change.
  */
-function cedrusServiceWorker(): Plugin {
+function shuuServiceWorker(): Plugin {
   return {
-    name: 'cedrus-service-worker',
+    name: 'shuu-service-worker',
     apply: 'build',
     generateBundle(_options, bundle) {
       const publicFiles = listFiles('public').filter(
@@ -48,7 +48,7 @@ function listFiles(dir: string, prefix = ''): string[] {
 }
 
 export default defineConfig({
-  plugins: [react(), cedrusServiceWorker()],
+  plugins: [react(), shuuServiceWorker()],
   resolve: {
     alias: {
       '@': '/src'
