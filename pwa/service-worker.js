@@ -1,5 +1,5 @@
 /*
- * Cedrus service worker: makes the app work offline.
+ * Shuu service worker: makes the app work offline.
  *
  * This is a template. At build time the `cedrusServiceWorker` plugin in
  * vite.config.ts fills in the list of files to save and a version number,

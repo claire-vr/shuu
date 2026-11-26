@@ -1,6 +1,8 @@
-# Cedrus
+# Shuu
 
-Cedrus is a scalable React application for learning Lebanese Arabic written only in phonetic Latin script. The first version establishes the app shell, routing, styling system, and installable PWA configuration without adding learning content or fake data.
+(Formerly called Cedrus; internal names like the database file and storage keys keep that name.)
+
+Shuu is a scalable React application for learning Lebanese Arabic written only in phonetic Latin script. The first version establishes the app shell, routing, styling system, and installable PWA configuration without adding learning content or fake data.
 
 ## Tech Stack
 
@@ -85,7 +87,7 @@ src/
 
 ## PWA and offline use
 
-Cedrus can be added to the iPhone home screen (Safari → Share → Add to Home Screen) and works offline.
+Shuu can be added to the iPhone home screen (Safari → Share → Add to Home Screen) and works offline.
 
 - `pwa/service-worker.js` is a template. At build time the small plugin in `vite.config.ts` fills in the list of files to save and a version number, and writes `dist/service-worker.js`.
 - The first visit with a connection saves the whole app, including all words (they are bundled into the app).

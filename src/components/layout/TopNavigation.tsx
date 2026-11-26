@@ -16,7 +16,7 @@ export function TopNavigation() {
           to="/"
           className="text-xl font-bold tracking-normal text-cedar-900"
         >
-          Cedrus
+          Shuu
         </NavLink>
         <div className="flex items-center gap-1 sm:gap-2">
           {links.map((link) => (

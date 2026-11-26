@@ -12,7 +12,7 @@ export function HomePage() {
           Learn Lebanese Arabic
         </p>
         <h1 className="text-5xl font-black leading-tight text-cedar-900 sm:text-7xl">
-          Cedrus
+          Shuu
         </h1>
         <p className="mt-5 text-2xl font-semibold text-cedar-700 sm:text-3xl">
           Learn Lebanese Arabic
