@@ -11,7 +11,8 @@ export function vocabularyCard(item: Item): PracticeCard {
     prompt: item.english,
     answer: item.lebanese,
     note: item.notes || undefined,
-    linked: linkedItems(item)
+    // The card already shows this word, so Linked items starts with the others.
+    linked: linkedItems(item, { withWord: false })
   };
 }
 
@@ -20,7 +21,10 @@ export function vocabularyCard(item: Item): PracticeCard {
  * related words (slow, slowly), shown under "Linked items" once answered. Verb conjugations are left
  * out: they have their own drill.
  */
-function linkedItems(item: Item): PracticeCard['linked'] {
+function linkedItems(
+  item: Item,
+  { withWord = true } = {}
+): PracticeCard['linked'] {
   const forms = item.forms.filter(
     (form) =>
       !(form.form in tenseLabels) &&
@@ -32,8 +36,10 @@ function linkedItems(item: Item): PracticeCard['linked'] {
     return undefined;
   // When a form is the same as the word (to a man = the base), show it once.
   const baseIsForm = forms.some((form) => form.lebanese === item.lebanese);
-  return [
-    ...(baseIsForm ? [] : [{ label: item.english, lebanese: item.lebanese }]),
+  const entries = [
+    ...(baseIsForm || !withWord
+      ? []
+      : [{ label: item.english, lebanese: item.lebanese }]),
     ...forms.map((form) => ({
       label: linkedLabel(item, form),
       lebanese: form.lebanese
@@ -48,6 +54,7 @@ function linkedItems(item: Item): PracticeCard['linked'] {
       lebanese: other.lebanese
     }))
   ];
+  return entries.length > 0 ? entries : undefined;
 }
 
 function linkedLabel(item: Item, form: ItemForm) {
@@ -247,8 +254,7 @@ export function reviewCards(words: Item[]): PracticeCard[] {
         // Show what this reply answers: the same person's form, or the base phrase.
         const answered =
           parent.forms.find(
-            (form) =>
-              SAY_TO_FORMS.includes(form.form) && form.person === person
+            (form) => SAY_TO_FORMS.includes(form.form) && form.person === person
           )?.lebanese ?? parent.lebanese;
         return {
           ...card,
