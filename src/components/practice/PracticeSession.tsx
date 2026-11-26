@@ -4,6 +4,11 @@ import { checkAnswer, type Check } from '@/lib/answers';
 import { recordAnswer } from '@/lib/progress';
 import { isArabic } from '@/lib/script';
 
+/** Lets a line break after a slash: “honoured/enchanté” wraps as “honoured/ enchanté”. */
+function softBreaks(text: string) {
+  return text.replace(/\//g, '/\u200B');
+}
+
 export type PracticeCard = {
   id: string;
   /** Small line above the question, e.g. "to write · katab". */
@@ -151,7 +156,9 @@ export function PracticeSession({
             {card.prompt}
           </p>
         ) : (
-          <p className="mt-1 text-4xl font-bold text-gray-900">{card.prompt}</p>
+          <p className="mt-1 text-4xl font-bold text-gray-900">
+            {softBreaks(card.prompt)}
+          </p>
         )}
         {card.cue && <p className="mt-2 text-lg text-cedar-700">{card.cue}</p>}
         {card.note && (
@@ -208,7 +215,7 @@ export function PracticeSession({
               {check && <Verdict check={check} gaveUp={gaveUp} />}
               <div className="mt-2 flex items-baseline justify-center gap-4">
                 <span className="text-3xl text-lebanon-redDark">
-                  {card.answer}
+                  {softBreaks(card.answer)}
                 </span>
               </div>
               {card.answerHint && (
